@@ -25,24 +25,24 @@ const jetbrains = JetBrains_Mono({
 
 export const metadata: Metadata = {
   title: {
-    default: "Demo Day | Next Chapter — Spring '26",
+    default: "Demo Day | Next Chapter — Fall '26",
     template: "%s | Next Chapter Demo Day",
   },
   description:
-    "Explore the products built by Next Chapter's Spring 2026 cohort. Conference-quality showcases of real software built by justice-impacted technologists.",
+    "Explore the products built by Next Chapter's Fall 2026 cohort. Conference-quality showcases of real software built by justice-impacted technologists.",
   metadataBase: new URL("https://demo.nextchapterproject.org"),
   openGraph: {
-    title: "Demo Day | Next Chapter — Spring '26",
+    title: "Demo Day | Next Chapter — Fall '26",
     description:
-      "Explore the products built by Next Chapter's Spring 2026 cohort.",
+      "Explore the products built by Next Chapter's Fall 2026 cohort.",
     type: "website",
     siteName: "Next Chapter Demo Day",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Demo Day | Next Chapter — Spring '26",
+    title: "Demo Day | Next Chapter — Fall '26",
     description:
-      "Explore the products built by Next Chapter's Spring 2026 cohort.",
+      "Explore the products built by Next Chapter's Fall 2026 cohort.",
   },
 };
 

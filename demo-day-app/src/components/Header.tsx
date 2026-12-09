@@ -75,7 +75,7 @@ export default function Header() {
               Demo Day
             </span>
             <span className="text-label text-lime/80" style={{ fontSize: "0.5625rem" }}>
-              Spring &apos;26
+              Fall &apos;26
             </span>
           </Link>
         </div>

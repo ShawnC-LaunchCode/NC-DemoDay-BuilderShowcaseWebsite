@@ -99,7 +99,7 @@ export default function Sidebar({ presenters }: SidebarProps) {
         {/* Sidebar footer */}
         <div className="px-5 py-4 border-t border-border-default">
           <p className="text-[0.6875rem] text-ink-muted leading-relaxed">
-            Spring &apos;26 Cohort
+            Fall &apos;26 Cohort
             <br />
             <span className="text-indigo-soft">Next Chapter Project</span>
           </p>

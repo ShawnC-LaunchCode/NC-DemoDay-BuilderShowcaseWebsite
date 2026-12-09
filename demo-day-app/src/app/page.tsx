@@ -15,14 +15,14 @@ export default function HomePage() {
         >
           <div className="max-w-3xl">
             <div className="kicker kicker--light mb-6">
-              Spring &apos;26 Cohort
+              Fall &apos;26 Cohort
             </div>
             <h1 className="text-display text-paper text-[clamp(2.5rem,5vw,4.5rem)] mb-6">
               Demo Day{" "}
               <span className="text-lime">Showcase</span>
             </h1>
             <p className="text-paper/70 text-lg leading-relaxed max-w-xl mb-10">
-              Explore the products built by Next Chapter&apos;s Spring 2026 cohort.
+              Explore the products built by Next Chapter&apos;s Fall 2026 cohort.
               Real software solving real problems, built by builders ready to
               ship, prove, and lead.
             </p>

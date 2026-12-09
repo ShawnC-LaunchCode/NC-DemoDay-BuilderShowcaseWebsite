@@ -89,7 +89,7 @@ export default async function PresenterPage({ params }: PresenterPageProps) {
       <footer className="px-6 sm:px-10 lg:px-14 py-8 bg-cream/40 animate-fade-in delay-7">
         <div className="max-w-3xl">
           <p className="text-[0.75rem] text-ink-muted">
-            Spring &apos;26 Demo Day · Next Chapter Project
+            Fall &apos;26 Demo Day · Next Chapter Project
           </p>
         </div>
       </footer>
