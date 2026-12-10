@@ -35,6 +35,7 @@ export const ProjectSchema = z.object({
   screenshots: ScreenshotsSchema,
   heroGraphic: z.string().optional(),
   bookingLink: z.string().optional(),
+  videoUrl: z.string().optional(),
 });
 
 export const LinksSchema = z.object({

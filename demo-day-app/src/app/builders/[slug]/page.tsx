@@ -2,6 +2,7 @@ import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import { getPresenterBySlug, getAllPresenterSlugs } from "@/lib/presenters";
 import ProjectHero from "@/components/ProjectHero";
+import VideoWalkthrough from "@/components/VideoWalkthrough";
 import ScreenshotGallery from "@/components/ScreenshotGallery";
 import QuickFacts from "@/components/QuickFacts";
 import ProjectOverview from "@/components/ProjectOverview";
@@ -55,7 +56,12 @@ export default async function PresenterPage({ params }: PresenterPageProps) {
         <ProjectHero presenter={presenter} />
       </div>
 
-      {/* 2. Screenshots Gallery */}
+      {/* 2. Video Walkthrough */}
+      <div className="animate-fade-in-up delay-1">
+        <VideoWalkthrough presenter={presenter} />
+      </div>
+
+      {/* 3. Screenshots Gallery */}
       <div className="animate-fade-in-up delay-1">
         <ScreenshotGallery presenter={presenter} />
       </div>

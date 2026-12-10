@@ -43,6 +43,7 @@ const presenterSchema = z.object({
       desktop: z.string(),
       mobile: z.string(),
     }),
+    videoUrl: z.string().optional(),
   }),
   links: z.object({
     github: z.string(),
@@ -139,6 +140,8 @@ async function main() {
     return idx >= 0 ? idx : fallback;
   };
 
+  // Optional 90-120s walkthrough video link (picked up automatically once the form has a "video" question)
+  const videoHeaderIndex = findColumn(/video/i, -1);
   const bookingHeaderIndex = findColumn(/booking|calendly|booking link|booking_url|bookingurl/i, -1);
   const heroGraphicHeaderIndex = findColumn(/hero.*graphic|hero.*image|hero graphic|hero image/i, 28);
   const desktopOriginalHeaderIndex = findColumn(/desktop.*screenshot|desktop screenshot|desktop/i, 29);
@@ -278,6 +281,7 @@ async function main() {
         },
         heroGraphic: heroGraphicPath || undefined,
         bookingLink: bookingLink || undefined,
+        videoUrl: (videoHeaderIndex >= 0 ? row[videoHeaderIndex] : '') || undefined,
       },
       proudestAccomplishment: row[19] || '',
       lessonLearned: row[20] || '',
