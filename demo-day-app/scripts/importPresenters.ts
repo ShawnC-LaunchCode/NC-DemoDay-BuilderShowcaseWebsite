@@ -56,6 +56,14 @@ const presenterSchema = z.object({
   }),
 });
 
+// Split a comma-separated checkbox answer, dropping blanks and stray trailing periods ("Prettier." -> "Prettier")
+function parseList(value: string | undefined) {
+  return (value || '')
+    .split(',')
+    .map((s) => s.trim().replace(/\.+$/, '').trim())
+    .filter(Boolean);
+}
+
 function generateSlug(name: string) {
   return name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)+/g, '');
 }
@@ -146,8 +154,9 @@ async function main() {
 
   // Skip header row (index 0)
   for (let i = 1; i < rows.length; i++) {
-    const row = rows[i];
-    
+    // Trim stray whitespace from every answer (e.g. a pasted URL with a leading space)
+    const row: string[] = rows[i].map((cell) => (typeof cell === 'string' ? cell.trim() : String(cell ?? '')));
+
     // Map columns based on the discovered headers
     const name = row[2] || '';
     const slug = generateSlug(name);
@@ -257,8 +266,8 @@ async function main() {
         keyFeatures,
         biggestChallenge: row[14] || '',
         futurePlans: row[15] || '',
-        techStack: (row[18] || '').split(',').map((s: string) => s.trim()).filter(Boolean),
-        aiUsage: (row[16] || '').split(',').map((s: string) => s.trim()).filter(Boolean),
+        techStack: parseList(row[18]),
+        aiUsage: parseList(row[16]),
         liveUrl: row[23] || '',
         repositoryUrl: row[24] || '',
         requiresLogin: !!requiresLogin,
