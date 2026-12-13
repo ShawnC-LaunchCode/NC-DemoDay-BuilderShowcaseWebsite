@@ -21,7 +21,7 @@ export default function ProjectOverview({ presenter }: ProjectOverviewProps) {
             </div>
             <h3 className="text-heading text-lg">The Problem</h3>
           </div>
-          <p className="text-ink-muted leading-relaxed pl-[42px]">
+          <p className="text-ink-muted leading-relaxed whitespace-pre-line pl-[42px]">
             {project.problem}
           </p>
         </div>
@@ -34,7 +34,7 @@ export default function ProjectOverview({ presenter }: ProjectOverviewProps) {
             </div>
             <h3 className="text-heading text-lg">Target Audience</h3>
           </div>
-          <p className="text-ink-muted leading-relaxed pl-[42px]">
+          <p className="text-ink-muted leading-relaxed whitespace-pre-line pl-[42px]">
             {project.targetAudience}
           </p>
         </div>
@@ -56,7 +56,7 @@ export default function ProjectOverview({ presenter }: ProjectOverviewProps) {
                 <span className="text-label text-indigo-soft mt-0.5 shrink-0 w-5 text-center">
                   {String(index + 1).padStart(2, "0")}
                 </span>
-                <p className="text-ink/80 text-[0.9375rem] leading-relaxed">
+                <p className="text-ink/80 text-[0.9375rem] leading-relaxed whitespace-pre-line">
                   {feature}
                 </p>
               </div>
@@ -72,7 +72,7 @@ export default function ProjectOverview({ presenter }: ProjectOverviewProps) {
             </div>
             <h3 className="text-heading text-lg">Biggest Challenge</h3>
           </div>
-          <p className="text-ink-muted leading-relaxed pl-[42px]">
+          <p className="text-ink-muted leading-relaxed whitespace-pre-line pl-[42px]">
             {project.biggestChallenge}
           </p>
         </div>
@@ -86,7 +86,7 @@ export default function ProjectOverview({ presenter }: ProjectOverviewProps) {
               </div>
               <h3 className="text-heading text-lg">What&apos;s Next</h3>
             </div>
-            <p className="text-ink-muted leading-relaxed pl-[42px]">
+            <p className="text-ink-muted leading-relaxed whitespace-pre-line pl-[42px]">
               {project.futurePlans}
             </p>
           </div>

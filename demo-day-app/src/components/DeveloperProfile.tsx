@@ -35,7 +35,7 @@ export default function DeveloperProfile({ presenter }: DeveloperProfileProps) {
           {/* Name + Bio */}
           <div className="flex-1">
             <h3 className="text-heading text-xl mb-2">{presenter.name}</h3>
-            <p className="text-ink-muted leading-relaxed">{presenter.bio}</p>
+            <p className="text-ink-muted leading-relaxed whitespace-pre-line">{presenter.bio}</p>
           </div>
         </div>
 
@@ -51,7 +51,7 @@ export default function DeveloperProfile({ presenter }: DeveloperProfileProps) {
                 Proudest Accomplishment
               </h4>
             </div>
-            <p className="text-sm text-ink/80 leading-relaxed">
+            <p className="text-sm text-ink/80 leading-relaxed whitespace-pre-line">
               {presenter.proudestAccomplishment}
             </p>
           </div>
@@ -66,7 +66,7 @@ export default function DeveloperProfile({ presenter }: DeveloperProfileProps) {
                 Lesson Learned
               </h4>
             </div>
-            <p className="text-sm text-ink/80 leading-relaxed">
+            <p className="text-sm text-ink/80 leading-relaxed whitespace-pre-line">
               {presenter.lessonLearned}
             </p>
           </div>
