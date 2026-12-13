@@ -25,26 +25,14 @@
         "TypeScript",
         "JavaScript",
         "Next.js",
+        "Node.js",
         "PostgreSQL",
         "Anthropic API",
         "Tailwind CSS",
         "Neon",
         "Vercel",
         "Prisma",
-        "Kysely",
-        "Clerk",
-        "Better Auth",
-        "Neon Auth",
-        "Neon Functions",
-        "DaisyUI",
-        "Zod",
-        "Playwright",
-        "ESLint",
-        "Git",
-        "GitHub",
-        "Node.js",
-        "PDF-Lib",
-        "Prettier"
+        "Zod"
       ],
       "aiUsage": [
         "Planning",
@@ -70,6 +58,196 @@
       "github": "https://github.com/kendrahartnett",
       "linkedin": "https://www.linkedin.com/in/kendrahartnett/",
       "portfolio": "https://kendrahartnett.com/"
+    },
+    "publishing": {
+      "approved": true,
+      "displayOrder": 0,
+      "permissions": []
+    }
+  },
+  {
+    "id": "michael-sprague",
+    "slug": "michael-sprague",
+    "name": "Michael Sprague",
+    "bio": "I’m Michael Sprague, a full-stack developer and AI technical specialist building secure, practical tools for AI workflows and the modern web. Drawing on a business background, hands-on AI model evaluation, cybersecurity labs, and an interest in hybrid quantum-classical modeling, I enjoy bridging human judgment with reliable software systems. Whether building full-stack apps like RaterReady or writing backend tools in Python, I focus on solving complex problems with resilient architecture.",
+    "headshot": "/presenters/michael-sprague/headshot.webp",
+    "proudestAccomplishment": "I am most proud of translating complex RLHF evaluation standards into a structured, self-paced learning product from scratch. Drawing on my hands-on experience evaluating AI models, I architected a clear progression from diagnostic placement and split-screen calibration labs to timed qualification exams. Seeing domain knowledge turn into a cohesive Next.js and PostgreSQL application that helps credentialed learners break into remote AI work is the highlight of the build.",
+    "lessonLearned": "Upfront planning is essential so you do not have to rework connected areas of the application later. When curriculum modules, exam states, and grading logic depend on the same data models, rushing into code creates costly ripple effects. Defining clear schemas and user flows early kept development moving smoothly.",
+    "project": {
+      "name": "RaterReady",
+      "tagline": "RaterReady is a free, self-paced training and qualification platform that prepares justice-impacted talent for remote AI evaluation and RLHF careers.",
+      "category": "Employment",
+      "targetAudience": "Justice-impacted graduates of prison college or coding programs who hold strong degrees and certificates, but need practical, verifiable AI evaluation experience and a fast path to remote income.",
+      "problem": "Formerly incarcerated job seekers with technical training or college degrees are caught between standard entry-level reentry jobs (where they are deemed overqualified) and skill-aligned professional roles (where conventional hiring filters and credential gaps block entry). This lack of visible, competency-based pathways forces skilled talent into severe underemployment and stalls economic reintegration.",
+      "keyFeatures": [
+        "Split-Screen RLHF Calibration Labs: Mirrors production annotation tools by pairing side-by-side model comparisons with untimed practice and instant, rubric-backed feedback on every rating.",
+        "Timed Qualification Exams & Hybrid Grading: Simulates real platform assessments under realistic time limits, combining deterministic rubric checks with AI-assisted grading to verify readiness",
+        "Curated Opportunity & Referral Pipeline connects exam-verified candidates directly to vetted remote AI evaluation roles and referral pathways for hiring."
+      ],
+      "biggestChallenge": "The biggest product challenge is evolving our referral system from simple outbound links into formal B2B partnerships with AI data platforms. Graduates still take each platform's own qualification exam, so the hurdle is negotiating agreements that flag RaterReady completers for guaranteed human review rather than automated filtering, while unlocking institutional referral payouts to sustainably fund operations and keep the platform free.",
+      "futurePlans": "With another month, I would expand our Technical Skill preview into a full Technical Skill 1–6 curriculum that mirrors our generalist track with interactive lessons, calibration labs, and timed exams. To support hands-on verification, I would also build an isolated code sandbox where learners can test AI-generated Python and SQL outputs against hidden unit tests.",
+      "techStack": [
+        "React",
+        "TypeScript",
+        "Next.js",
+        "Node.js",
+        "PostgreSQL",
+        "OpenAI API",
+        "Tailwind CSS",
+        "Neon",
+        "Vercel",
+        "Gemini API",
+        "Prisma",
+        "Auth.js"
+      ],
+      "aiUsage": [
+        "Planning",
+        "UI Design",
+        "Architecture",
+        "Code Generation",
+        "Debugging",
+        "Documentation",
+        "Learning Concepts",
+        "Testing",
+        "Refactoring"
+      ],
+      "liveUrl": "https://rater-ready.vercel.app/",
+      "repositoryUrl": "https://github.com/Mic-Sp/RaterReady",
+      "requiresLogin": true,
+      "demoCredentials": {
+        "username": "username: demo",
+        "password": "marcus password: marcuspass"
+      },
+      "screenshots": {
+        "desktop": "/presenters/michael-sprague/desktop.webp",
+        "mobile": "/presenters/michael-sprague/mobile.webp"
+      },
+      "videoUrl": "https://youtu.be/hpC7NWl0dDE"
+    },
+    "links": {
+      "github": "https://github.com/Mic-Sp/",
+      "linkedin": "https://www.linkedin.com/in/michael-sprague-it/",
+      "portfolio": "https://michaelsprague.dev/"
+    },
+    "publishing": {
+      "approved": true,
+      "displayOrder": 0,
+      "permissions": []
+    }
+  },
+  {
+    "id": "hernan-carvente-martinez",
+    "slug": "hernan-carvente-martinez",
+    "name": "Hernan Carvente-Martinez",
+    "bio": "I’m Hernán Carvente-Martinez, a Chicano social entrepreneur, nonprofit executive, and AI builder with over a decade of experience advancing justice and expanding opportunities for young people. Drawing from my own experience with incarceration, I’m passionate about building technology that addresses systemic barriers and creates pathways to economic mobility. Through OpenRaiz, I’m bringing together my background in social impact and emerging technology to help young people discover opportunities that recognize the value of their lived experience.",
+    "headshot": "/presenters/hernan-carvente-martinez/headshot.webp",
+    "proudestAccomplishment": "I’m most proud that I transformed an idea rooted in my lived experience into my first functioning full-stack application.\n\nOpenRaiz is not just a mockup. It has a real database, verified user accounts, an administrative approval process, bilingual access, and AI tools that help people connect their experience to opportunities and practice for interviews.\n\nI’m especially proud that I did not treat AI as just a flashy feature. I built safeguards around it: the AI runs on the server, has usage limits, does not make hiring decisions, and does not save what users type into the coaching tools.\n\nAs someone transitioning into technology, completing and deploying a working product showed me that I can learn a complex technology stack, direct AI coding tools responsibly, test my work, and build something that responds to a problem I understand personally.",
+    "lessonLearned": "One lesson I learned is that AI can help you build much faster, but it cannot replace human judgment and verification. Claude Code helped me write and improve the application, but I still had to define the problem, make decisions, test each feature, review what the AI produced, and confirm that the live product worked as intended.\n\nWorking in small steps made the project more manageable and prevented mistakes from becoming larger problems.The experience taught me that the most effective way to use AI is not to accept everything it generates. It is to give it clear direction, verify its work, and remain responsible for the final product.",
+    "project": {
+      "name": "OpenRaiz",
+      "tagline": "OpenRaiz is an AI-powered platform that helps young adults impacted by incarceration discover paid opportunities, understand how their skills and lived experience translate into career pathways, and prepare for interviews with confidence.",
+      "category": "Employment",
+      "targetAudience": "Young adults ages 18–30 impacted by the justice system, particularly those navigating reentry, completing workforce development programs, or pursuing nontraditional career pathways who face barriers to meaningful employment and economic mobility.",
+      "problem": "Young adults impacted by the justice system often face significant barriers to employment, even after completing education, leadership, or workforce development programs. Opportunities are scattered across multiple platforms, eligibility requirements are often unclear, and traditional hiring practices undervalue lived experience and transferable skills. Many young people also lack access to professional networks, personalized career guidance, and interview preparation. OpenRaiz addresses these gaps by bringing relevant opportunities into one accessible platform and using AI to help young adults understand their qualifications, articulate their strengths, and navigate the job search with greater confidence and independence.",
+      "keyFeatures": [
+        "Curated Opportunity Hub",
+        "AI-Powered Job Fit Analysis.",
+        "AI Interview Coach"
+      ],
+      "biggestChallenge": "My biggest challenge was designing AI features that provide meaningful, personalized career guidance without reinforcing existing hiring biases or making assumptions about someone’s background. I had to think critically about prompt engineering, AI guardrails, and how to translate complex job requirements into accessible, actionable guidance while preserving user dignity and agency.",
+      "futurePlans": "I would build personalized user profiles, AI-powered opportunity matching, and an application tracking dashboard. I would also develop an employer and community partner portal to expand the opportunity pipeline and conduct user testing with justice-impacted young adults to ensure the platform reflects their actual needs and experiences.",
+      "techStack": [
+        "React",
+        "JavaScript",
+        "Next.js",
+        "PostgreSQL",
+        "Neon",
+        "Prisma"
+      ],
+      "aiUsage": [
+        "Planning",
+        "UI Design",
+        "Architecture",
+        "Code Generation",
+        "Debugging",
+        "Documentation",
+        "Testing",
+        "Branding"
+      ],
+      "liveUrl": "https://www.openraiz.com/en",
+      "repositoryUrl": "https://github.com/hcarvente/openraiz-3",
+      "requiresLogin": false,
+      "screenshots": {
+        "desktop": "/presenters/hernan-carvente-martinez/desktop.webp",
+        "mobile": "/presenters/hernan-carvente-martinez/mobile.webp"
+      },
+      "videoUrl": "https://www.youtube.com/watch?v=tIeltWgpwrU"
+    },
+    "links": {
+      "github": "https://github.com/hcarvente",
+      "linkedin": "https://www.linkedin.com/in/carventehernan/",
+      "portfolio": "https://hernancarventemartinez.com/"
+    },
+    "publishing": {
+      "approved": true,
+      "displayOrder": 0,
+      "permissions": []
+    }
+  },
+  {
+    "id": "christian-toro",
+    "slug": "christian-toro",
+    "name": "Christian Toro",
+    "bio": "Hello! My name is Christian Toro, a NYC native. I have always had a deep passion for tech. I enjoy making complicated systems work for ordinary people: navigating bureaucracy, maintaining privacy, and gaming (avid gamer here). I am known amongst my peers to efficiently utilize terminals and CLIs to facilitate a systems-minded development approach for engineering efficiency, automation, and resource optimization.",
+    "headshot": "/presenters/christian-toro/headshot.webp",
+    "proudestAccomplishment": "Developing an application utilizing the BMAD method for the first time.",
+    "lessonLearned": "Working small and committing small is an integral methodology when working with AI tools.",
+    "project": {
+      "name": "Traverse - Housing Plan Services",
+      "tagline": "Traverse helps people leaving prison or jail in NYC and Westchester stop guessing and start applying: in minutes, they know which housing programs are worth their time today, what to bring, and what opens up next, without giving up their privacy.",
+      "category": "Other",
+      "targetAudience": "This product is designed to help people leaving incarceration who need housing in NYC and Westchester, in English and Spanish, and the housing counselors who support them. They can review a shared plan, confirm what is right ans what isn't.",
+      "problem": "In 2024, 45% of people released from New York State prisons had no home to go to. Housing help exists, but it is scattered across agencies, programs and landlords, each with its own rules. Unable to see what they qualify for, people apply blindly, get rejected and give up, and many never learn the rights that can protect them on their journey. Traverse solves this navigation problem. About 12 private questions become a personal plan for NYC or Westchester county: which programs to pursue now, which open later and when, what documents to bring, what a landlord may legally consider, and who can help. Counselors benefit too: with the user's permission, they can review the same plan and flag mistakes. Traverse can't create more housing, but it can help people reach the help that already exists.",
+      "keyFeatures": [
+        "A plan, not a directory. About 12 questions sort housing programs into what you can pursue now, not yet, or not at all. Each result gives the reason, the next step, its source and the date it was last reviewed.",
+        "Private by design. The plan is worked out on your own phone, and your answers stay there unless you choose to share them. No account is needed, and Exit erases everything on the device.",
+        "A counselor in the loop, on your terms. Share a copy of your plan with a verified counselor, who can confirm what's right and flag what isn't. You see each time they open it, and you can stop sharing at any time."
+      ],
+      "biggestChallenge": "Being useful without collecting sensitive data. A housing plan depends on a person's record, income and household, details that could hurt them if exposed. So the rules engine runs entirely on their phone. The hard part came when counselors needed to see a plan: I had to add accounts and sharing without breaking that promise. Now answers and results leave the phone only in a copy the person chooses to send and can revoke anytime, and automated tests check that they don't leak any other way.",
+      "futurePlans": "I would get Traverse ready for its first real users: a 25-person Bronx pilot with a reentry partner. First, trust: a fair-housing attorney reviews the rights and eligibility content, a bilingual reviewer checks the Spanish, and people with lived experience test the app. Then build the pilot tools already planned: enrollment with clear consent, monthly housing check-ins, and anonymous results that show whether people actually find and keep a home.",
+      "techStack": [
+        "TypeScript",
+        "JavaScript",
+        "Node.js",
+        "Python",
+        "PostgreSQL",
+        "Cloudflare Workers",
+        "Zod",
+        "Playwright",
+        "Vitest"
+      ],
+      "aiUsage": [
+        "Planning",
+        "UI Design",
+        "Architecture",
+        "Code Generation",
+        "Debugging",
+        "Documentation",
+        "Testing"
+      ],
+      "liveUrl": "https://housing-plan-pilot.christian-toro620.workers.dev/",
+      "repositoryUrl": "https://github.com/ChristianToro/capstone_housing",
+      "requiresLogin": false,
+      "screenshots": {
+        "desktop": "/presenters/christian-toro/desktop.webp",
+        "mobile": "/presenters/christian-toro/mobile.webp"
+      },
+      "videoUrl": "https://drive.google.com/file/d/1OMTzIT93F5WMnVJGbiWj6vR9Nkl6qlp5/view?usp=sharing"
+    },
+    "links": {
+      "github": "https://github.com/ChristianToro",
+      "linkedin": "https://www.linkedin.com/in/chris-toro-nyc/",
+      "portfolio": "https://christiantoro.dev/"
     },
     "publishing": {
       "approved": true,
