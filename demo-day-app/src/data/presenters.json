@@ -206,7 +206,7 @@
       "name": "Traverse - Housing Plan Services",
       "tagline": "Traverse helps people leaving prison or jail in NYC and Westchester stop guessing and start applying: in minutes, they know which housing programs are worth their time today, what to bring, and what opens up next, without giving up their privacy.",
       "category": "Housing",
-      "targetAudience": "This product is designed to help people leaving incarceration who need housing in NYC and Westchester, in English and Spanish, and the housing counselors who support them. They can review a shared plan, confirm what is right ans what isn't.",
+      "targetAudience": "This product is designed to help people leaving incarceration who need housing in NYC and Westchester, in English and Spanish, and the housing counselors who support them. They can review a shared plan, confirm what is right and what isn't.",
       "problem": "In 2024, 45% of people released from New York State prisons had no home to go to. Housing help exists, but it is scattered across agencies, programs and landlords, each with its own rules. Unable to see what they qualify for, people apply blindly, get rejected and give up, and many never learn the rights that can protect them on their journey. Traverse solves this navigation problem. About 12 private questions become a personal plan for NYC or Westchester county: which programs to pursue now, which open later and when, what documents to bring, what a landlord may legally consider, and who can help. Counselors benefit too: with the user's permission, they can review the same plan and flag mistakes. Traverse can't create more housing, but it can help people reach the help that already exists.",
       "keyFeatures": [
         "A plan, not a directory. About 12 questions sort housing programs into what you can pursue now, not yet, or not at all. Each result gives the reason, the next step, its source and the date it was last reviewed.",
@@ -242,7 +242,7 @@
         "desktop": "/presenters/christian-toro/desktop.webp",
         "mobile": "/presenters/christian-toro/mobile.webp"
       },
-      "videoUrl": "https://drive.google.com/file/d/1OMTzIT93F5WMnVJGbiWj6vR9Nkl6qlp5/view?usp=sharing"
+      "videoUrl": "https://drive.google.com/file/d/1OMTzIT93F5WMnVJGbiWj6vR9Nkl6qlp5/view?usp=drive_link"
     },
     "links": {
       "github": "https://github.com/ChristianToro",
