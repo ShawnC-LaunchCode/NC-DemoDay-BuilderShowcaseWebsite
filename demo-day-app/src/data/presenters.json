@@ -14,9 +14,9 @@
       "targetAudience": "Pondroot is designed for people impacted by the justice system, especially those returning home after incarceration, who want to turn their experience into a résumé, navigate online hiring, and get a fair chance at a job.",
       "problem": "People returning home after incarceration often face barriers before they get a chance to show what they can do. Online applications, gaps in work history, résumé expectations, and automated screening can make valuable skills and experience easy to overlook. Many job seekers lack clear guidance on how to describe their strengths, navigate online hiring, or find employers willing to give them a fair chance. Pondroot helps people recognize their skills, build a résumé that reflects their experience, and prepare to apply with confidence. Its next step is to build relationships with trusted employers and community partners who can connect that preparation to real job opportunities.",
       "keyFeatures": [
-        "1.\tAI-Assisted Employment Readiness — Helps candidates identify transferable skills, recognize their strengths, and prepare to communicate their professional value.",
-        "2.\tRésumé Building and Management — Gives candidates tools to create, edit, and manage professional résumés.",
-        "3.\tRooted Network Foundation — Establishes the groundwork for verified employer partnerships, opportunity records, and trusted connections between candidates and employers."
+        "AI-Assisted Employment Readiness — Helps candidates identify transferable skills, recognize their strengths, and prepare to communicate their professional value.",
+        "Résumé Building and Management — Gives candidates tools to create, edit, and manage professional résumés.",
+        "Rooted Network Foundation — Establishes the groundwork for verified employer partnerships, opportunity records, and trusted connections between candidates and employers."
       ],
       "biggestChallenge": "My biggest technical challenge was grounding AI résumé suggestions in the user’s own experience. I built a workflow that links suggestions to the source details and requires user approval before exporting an AI-assisted résumé. I also implemented email verification and server-side access controls to protect saved work. Testing the full workflow taught me that release readiness depends on how those safeguards work together in production.",
       "futurePlans": "With another month, I would focus on a small Rooted Network pilot with verified employers and community partners. I’d build on Pondroot’s preparation tools to help candidates find relevant openings and choose when to share their skills and résumé. I’d test that journey with real users, using their feedback to turn employment readiness into trusted connections and a fair chance at a job.",
@@ -115,8 +115,8 @@
       "repositoryUrl": "https://github.com/Mic-Sp/RaterReady",
       "requiresLogin": true,
       "demoCredentials": {
-        "username": "username: demo",
-        "password": "marcus password: marcuspass"
+        "username": "demo-marcus",
+        "password": "marcuspass"
       },
       "screenshots": {
         "desktop": "/presenters/michael-sprague/desktop.webp",
@@ -142,7 +142,7 @@
     "bio": "I’m Hernán Carvente-Martinez, a Chicano social entrepreneur, nonprofit executive, and AI builder with over a decade of experience advancing justice and expanding opportunities for young people. Drawing from my own experience with incarceration, I’m passionate about building technology that addresses systemic barriers and creates pathways to economic mobility. Through OpenRaiz, I’m bringing together my background in social impact and emerging technology to help young people discover opportunities that recognize the value of their lived experience.",
     "headshot": "/presenters/hernan-carvente-martinez/headshot.webp",
     "proudestAccomplishment": "I’m most proud that I transformed an idea rooted in my lived experience into my first functioning full-stack application.\n\nOpenRaiz is not just a mockup. It has a real database, verified user accounts, an administrative approval process, bilingual access, and AI tools that help people connect their experience to opportunities and practice for interviews.\n\nI’m especially proud that I did not treat AI as just a flashy feature. I built safeguards around it: the AI runs on the server, has usage limits, does not make hiring decisions, and does not save what users type into the coaching tools.\n\nAs someone transitioning into technology, completing and deploying a working product showed me that I can learn a complex technology stack, direct AI coding tools responsibly, test my work, and build something that responds to a problem I understand personally.",
-    "lessonLearned": "One lesson I learned is that AI can help you build much faster, but it cannot replace human judgment and verification. Claude Code helped me write and improve the application, but I still had to define the problem, make decisions, test each feature, review what the AI produced, and confirm that the live product worked as intended.\n\nWorking in small steps made the project more manageable and prevented mistakes from becoming larger problems.The experience taught me that the most effective way to use AI is not to accept everything it generates. It is to give it clear direction, verify its work, and remain responsible for the final product.",
+    "lessonLearned": "One lesson I learned is that AI can help you build much faster, but it cannot replace human judgment and verification. Claude Code helped me write and improve the application, but I still had to define the problem, make decisions, test each feature, review what the AI produced, and confirm that the live product worked as intended.\n\nWorking in small steps made the project more manageable and prevented mistakes from becoming larger problems. The experience taught me that the most effective way to use AI is not to accept everything it generates. It is to give it clear direction, verify its work, and remain responsible for the final product.",
     "project": {
       "name": "OpenRaiz",
       "tagline": "OpenRaiz is an AI-powered platform that helps young adults impacted by incarceration discover paid opportunities, understand how their skills and lived experience translate into career pathways, and prepare for interviews with confidence.",
@@ -151,7 +151,7 @@
       "problem": "Young adults impacted by the justice system often face significant barriers to employment, even after completing education, leadership, or workforce development programs. Opportunities are scattered across multiple platforms, eligibility requirements are often unclear, and traditional hiring practices undervalue lived experience and transferable skills. Many young people also lack access to professional networks, personalized career guidance, and interview preparation. OpenRaiz addresses these gaps by bringing relevant opportunities into one accessible platform and using AI to help young adults understand their qualifications, articulate their strengths, and navigate the job search with greater confidence and independence.",
       "keyFeatures": [
         "Curated Opportunity Hub",
-        "AI-Powered Job Fit Analysis.",
+        "AI-Powered Job Fit Analysis",
         "AI Interview Coach"
       ],
       "biggestChallenge": "My biggest challenge was designing AI features that provide meaningful, personalized career guidance without reinforcing existing hiring biases or making assumptions about someone’s background. I had to think critically about prompt engineering, AI guardrails, and how to translate complex job requirements into accessible, actionable guidance while preserving user dignity and agency.",
@@ -205,7 +205,7 @@
     "project": {
       "name": "Traverse - Housing Plan Services",
       "tagline": "Traverse helps people leaving prison or jail in NYC and Westchester stop guessing and start applying: in minutes, they know which housing programs are worth their time today, what to bring, and what opens up next, without giving up their privacy.",
-      "category": "Other",
+      "category": "Housing",
       "targetAudience": "This product is designed to help people leaving incarceration who need housing in NYC and Westchester, in English and Spanish, and the housing counselors who support them. They can review a shared plan, confirm what is right ans what isn't.",
       "problem": "In 2024, 45% of people released from New York State prisons had no home to go to. Housing help exists, but it is scattered across agencies, programs and landlords, each with its own rules. Unable to see what they qualify for, people apply blindly, get rejected and give up, and many never learn the rights that can protect them on their journey. Traverse solves this navigation problem. About 12 private questions become a personal plan for NYC or Westchester county: which programs to pursue now, which open later and when, what documents to bring, what a landlord may legally consider, and who can help. Counselors benefit too: with the user's permission, they can review the same plan and flag mistakes. Traverse can't create more housing, but it can help people reach the help that already exists.",
       "keyFeatures": [
@@ -235,7 +235,7 @@
         "Documentation",
         "Testing"
       ],
-      "liveUrl": "https://housing-plan-pilot.christian-toro620.workers.dev/",
+      "liveUrl": "https://traversehousingplan.com/",
       "repositoryUrl": "https://github.com/ChristianToro/capstone_housing",
       "requiresLogin": false,
       "screenshots": {
@@ -248,6 +248,138 @@
       "github": "https://github.com/ChristianToro",
       "linkedin": "https://www.linkedin.com/in/chris-toro-nyc/",
       "portfolio": "https://christiantoro.dev/"
+    },
+    "publishing": {
+      "approved": true,
+      "displayOrder": 0,
+      "permissions": []
+    }
+  },
+  {
+    "id": "mikaila-brown",
+    "slug": "mikaila-brown",
+    "name": "Mikaila Brown",
+    "bio": "Hi, I'm Mikaila, and I have a B.S. in Information Technology from WGU, along with CompTIA Security+ and LPI Linux Essentials certifications. My interests include cybersecurity, cloud networking, web development and automation. I enjoy solving real-world problems, such as securing networks and using automation to turn slow, manual processes into simple tools people can use.",
+    "headshot": "/presenters/mikaila-brown/headshot.webp",
+    "proudestAccomplishment": "I'm most proud of integrating AI in a way that helps case managers while keeping them in control. It can suggest next steps, draft notes and rank alerts, but it never sends anything on its own, and names, phone numbers, emails and links are removed before information goes to the AI. That mattered to me because the people Anchor serves have sensitive information that needs protection.",
+    "lessonLearned": "I learned that AI is powerful but requires verification. It helped me move quickly, but I still had to test what it built, check that features worked the way I expected, and make sure a person stays in control of any decision that affects a client.",
+    "project": {
+      "name": "Anchor",
+      "tagline": "Anchor uses automation to save case managers time, increasing their capacity to help more people leaving a high-population facility like Cuyahoga County Jail reach their first treatment appointment through automated text reminders and staff alerts.",
+      "category": "Productivity",
+      "targetAudience": "Anchor is designed to help case managers who serve people leaving Cuyahoga County Jail, along with the people they support, who need timely reminders and follow-up to reach their first treatment appointment.",
+      "problem": "People leaving Cuyahoga County Jail often need to reach a first treatment appointment soon after release, while juggling barriers like missing ID, insurance, a phone, transportation or housing. Case managers serve a high volume of people, and much of their time can go to manual intake, reminders, follow-up and tracking who needs help. That limits how many people they can support, and some may slip through the cracks. Anchor automates routine outreach and alerts, and organizes each person's appointments and barriers in one place. This saves case managers time and increases their capacity to focus on the people who need them most.",
+      "keyFeatures": [
+        "Participants can sign up by text, give consent and note whether their phone is shared, which reduces the intake work case managers do by hand.",
+        "Participants can book time with a case manager by text, while automatic reminders and new-time offers after missed visits cut down on manual follow-up.",
+        "Anchor automatically opens a barrier when a visit is missed for no ride, no ID or no contact, so case managers can assign it and track it until it's resolved."
+      ],
+      "biggestChallenge": "Our biggest challenge is tracking and automating provider availability and capacity, because it depends on Anchor partnering with treatment providers to get accurate, timely information about their openings.",
+      "futurePlans": "With another month, I would partner with a few treatment providers and build a simple portal where they update their openings, so Anchor can show case managers current availability and suggest appointment times automatically.",
+      "techStack": [
+        "Next.js",
+        "Supabase",
+        "Anthropic API",
+        "Vercel"
+      ],
+      "aiUsage": [
+        "Planning",
+        "UI Design",
+        "Architecture",
+        "Code Generation",
+        "Debugging",
+        "Documentation",
+        "Testing"
+      ],
+      "liveUrl": "https://anchor-theta-ten.vercel.app/",
+      "repositoryUrl": "https://github.com/MikailaBrownTech/anchor",
+      "requiresLogin": true,
+      "demoCredentials": {
+        "username": "demo@anchor.test",
+        "password": "Anchor-2ecs-pg76-6mzq"
+      },
+      "screenshots": {
+        "desktop": "/presenters/mikaila-brown/desktop.webp",
+        "mobile": "/presenters/mikaila-brown/mobile.webp"
+      },
+      "videoUrl": "https://youtu.be/5Cc1oQnhsO8"
+    },
+    "links": {
+      "github": "https://github.com/MikailaBrownTech",
+      "linkedin": "https://www.linkedin.com/in/mikailabrown/",
+      "portfolio": "https://www.mikailabrown.dev/"
+    },
+    "publishing": {
+      "approved": true,
+      "displayOrder": 0,
+      "permissions": []
+    }
+  },
+  {
+    "id": "lance-gonzalez",
+    "slug": "lance-gonzalez",
+    "name": "Lance Gonzalez",
+    "bio": "I'm an AI practitioner and reentry technologist in Los Angeles. I've been on both sides of reentry, as a participant and as a community navigator, and I build AI tools for the gaps I've seen up close. As a Next Chapter AI Builder, I created Reroute, which helps people coming home compare paid programs by where they really led. I also teach AI to justice-impacted learners, and I'm looking for roles where I can build and put AI to work for workforce and reentry teams.",
+    "headshot": "/presenters/lance-gonzalez/headshot.webp",
+    "proudestAccomplishment": "Shipping a real, live full-stack app from my own lived experience: public browsing, AI guidance, navigator sign-in, and a review queue, all on a custom domain. Every release has to pass a full automated test run of 500+ checks before it goes live, so I can trust what's on screen at reroutenav.com.",
+    "lessonLearned": "AI is powerful but needs verification. My rule became \"control, verify, iterate, test.\" When a test failed, I fixed the code or the rules, never the test, and I tested again before anything shipped.",
+    "project": {
+      "name": "Reroute",
+      "tagline": "Reroute puts two or three paid reentry programs side by side and shows where each one actually led for past participants, so people choose with real evidence, not just the stipend size.",
+      "category": "Employment",
+      "targetAudience": "People recently home from incarceration who need income now and are deciding between paid training programs, plus the reentry navigators who help them weigh their options.",
+      "problem": "People coming home from incarceration need income fast, so they often pick whichever paid program pays the biggest stipend soonest. When it ends, many hop to the next stipend without building toward a lasting job. I've seen this \"stipend hop\" up close as a participant and as a navigator. The problem isn't the choice to take paid programs; it's that people choose without seeing what happened to those who went before them. Program flyers show the pay, not the outcomes. Reroute closes that gap so people can weigh money now against where a program really leads.",
+      "keyFeatures": [
+        "Side-by-side compare: pick two or three paid programs and see pay, timeline, and where past participants actually ended up, with the evidence shown, not ranked.",
+        "Ari, an AI guide you can type or talk to: say \"I need money fast\" and Ari opens the right programs and answers out loud in a voice you choose. Reroute's code supplies every fact and number; Ari only supplies the words.",
+        "Flyer Drop: anyone can snap a photo of a program flyer, AI reads it into a draft listing, and a reentry navigator reviews it before it goes public, so the community helps keep the list current."
+      ],
+      "biggestChallenge": "Keeping the AI honest. Ari could easily make up a number, promise a job, or nudge someone toward one program. I built it so the code owns every fact and Ari can only take a fixed set of actions. Then I tested it with a 32-phrase live exam and a 5-round demo script that had to pass every time. When two demo lines failed, I fixed the rules and reran until it held.",
+      "futurePlans": "Real program data from reentry partners, plus 30- and 90-day check-in texts so past participants report where a program actually led. I'd add text-message access for people with limited data, Spanish support, and open Reroute's MCP server to other reentry tools.",
+      "techStack": [
+        "React",
+        "TypeScript",
+        "JavaScript",
+        "Next.js",
+        "Node.js",
+        "PostgreSQL",
+        "Anthropic API",
+        "Tailwind CSS",
+        "Neon",
+        "Vercel",
+        "Prisma",
+        "Clerk",
+        "shadcn/ui",
+        "Vitest",
+        "Playwright",
+        "MCP",
+        "ElevenLabs"
+      ],
+      "aiUsage": [
+        "Planning",
+        "UI Design",
+        "Architecture",
+        "Code Generation",
+        "Debugging",
+        "Documentation",
+        "Learning Concepts",
+        "Testing",
+        "Refactoring",
+        "Video, image, and voice production (Higgsfield, ElevenLabs)"
+      ],
+      "liveUrl": "https://reroutenav.com",
+      "repositoryUrl": "https://github.com/LanceCodes1/reroute",
+      "requiresLogin": false,
+      "screenshots": {
+        "desktop": "/presenters/lance-gonzalez/desktop.webp",
+        "mobile": "/presenters/lance-gonzalez/mobile.webp"
+      },
+      "videoUrl": "https://youtu.be/90xFvV1Zj3c"
+    },
+    "links": {
+      "github": "https://github.com/LanceCodes1",
+      "linkedin": "https://www.linkedin.com/in/lance-o-gonzalez/",
+      "portfolio": "https://lance-gonzalez-portfolio.vercel.app/"
     },
     "publishing": {
       "approved": true,

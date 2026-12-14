@@ -57,6 +57,35 @@ const presenterSchema = z.object({
   }),
 });
 
+// The form's checkbox choices for "How did AI assist you during development?"
+const AI_USAGE_OPTIONS = ['Planning', 'UI Design', 'Architecture', 'Code Generation', 'Debugging', 'Documentation', 'Learning Concepts', 'Testing', 'Refactoring'];
+
+// Checked choices come first; anything after them is the learner's "Other" text,
+// which may contain its own commas, so keep it as one entry.
+function parseAiUsage(value: string | undefined) {
+  const parts = parseList(value);
+  const firstOther = parts.findIndex((p) => !AI_USAGE_OPTIONS.includes(p));
+  if (firstOther === -1) return parts;
+  return [...parts.slice(0, firstOther), parts.slice(firstOther).join(', ')];
+}
+
+// Parse the demo login answer. Learners write it many ways:
+//   "demo - pass123", "username: demo-marcus password: marcuspass",
+//   "Email: demo@anchor.test\nPassword: Anchor-2ecs-pg76-6mzq"
+function parseCredentials(value: string) {
+  const labeled = value.match(/^([\s\S]*?)\bpass(?:word)?\s*[:=]\s*([\s\S]+)$/i);
+  if (labeled) {
+    const username = labeled[1].replace(/^\s*(user(?:name)?|e-?mail|login)\s*[:=]\s*/i, '').replace(/[\s,;/|-]+$/, '').trim();
+    const password = labeled[2].trim();
+    if (username && password) return { username, password };
+  }
+  // Unlabeled: split on a spaced separator first so hyphens inside values survive
+  const spaced = value.split(/\s+[-/|]\s+|\n/);
+  const parts = spaced.length >= 2 ? spaced : value.split('-');
+  if (parts.length < 2) return undefined;
+  return { username: parts[0].trim(), password: parts.slice(1).join('-').trim() };
+}
+
 // Split a comma-separated checkbox answer, dropping blanks and stray trailing periods ("Prettier." -> "Prettier")
 function parseList(value: string | undefined) {
   return (value || '')
@@ -244,14 +273,7 @@ async function main() {
     const requiresLogin = row[21] && row[21].toLowerCase().includes('yes');
     let demoCredentials = undefined;
     if (requiresLogin && row[22]) {
-      // Very basic split assuming format "username - password"
-      const parts = row[22].split('-');
-      if (parts.length >= 2) {
-        demoCredentials = {
-          username: parts[0].trim(),
-          password: parts.slice(1).join('-').trim()
-        };
-      }
+      demoCredentials = parseCredentials(row[22]);
     }
 
     const rawPresenter = {
@@ -270,7 +292,7 @@ async function main() {
         biggestChallenge: row[14] || '',
         futurePlans: row[15] || '',
         techStack: parseList(row[18]),
-        aiUsage: parseList(row[16]),
+        aiUsage: parseAiUsage(row[16]),
         liveUrl: row[23] || '',
         repositoryUrl: row[24] || '',
         requiresLogin: !!requiresLogin,
