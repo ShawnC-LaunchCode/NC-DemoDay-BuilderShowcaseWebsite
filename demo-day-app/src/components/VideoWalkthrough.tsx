@@ -38,6 +38,10 @@ function toEmbed(url: string): Embed | null {
     const id = u.pathname.match(/^\/(?:share|embed)\/([a-zA-Z0-9]+)/)?.[1];
     return id ? { kind: "iframe", src: `https://www.loom.com/embed/${id}` } : null;
   }
+  if (host === "share.descript.com") {
+    const id = u.pathname.match(/^\/(?:view|embed)\/([a-zA-Z0-9]+)/)?.[1];
+    return id ? { kind: "iframe", src: `https://share.descript.com/embed/${id}` } : null;
+  }
   if (host === "drive.google.com") {
     const id = u.pathname.match(/\/file\/d\/([^/]+)/)?.[1] ?? u.searchParams.get("id");
     return id ? { kind: "iframe", src: `https://drive.google.com/file/d/${id}/preview` } : null;

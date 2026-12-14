@@ -79,11 +79,20 @@ function parseCredentials(value: string) {
     const password = labeled[2].trim();
     if (username && password) return { username, password };
   }
-  // Unlabeled: split on a spaced separator first so hyphens inside values survive
-  const spaced = value.split(/\s+[-/|]\s+|\n/);
+  // Unlabeled: split on line breaks or a spaced separator first so hyphens inside values survive.
+  // Drop any line that is just a link to the app.
+  const spaced = value.split(/\s+[-/|]\s+|\n/).map((s) => s.trim()).filter((s) => s && !/^https?:\/\//i.test(s));
   const parts = spaced.length >= 2 ? spaced : value.split('-');
   if (parts.length < 2) return undefined;
   return { username: parts[0].trim(), password: parts.slice(1).join('-').trim() };
+}
+
+// Learners often paste links without the scheme ("www.linkedin.com/in/...", "name.dev"),
+// which the browser would treat as a page on this site. Add https:// when missing.
+function normalizeUrl(value: string | undefined) {
+  const v = (value || '').trim();
+  if (!v || /^(https?:|mailto:)/i.test(v) || v.startsWith('/')) return v;
+  return /^[\w-]+(\.[\w-]+)+(\/|$)/.test(v) ? `https://${v}` : v;
 }
 
 // Split a comma-separated checkbox answer, dropping blanks and stray trailing periods ("Prettier." -> "Prettier")
@@ -132,7 +141,13 @@ async function downloadAndOptimizeImage(drive: drive_v3.Drive, fileId: string, d
       
     return true;
   } catch (error) {
-    console.error(`Failed to download/optimize image ${fileId}:`, error);
+    const reason = error instanceof Error ? error.message.split('\n').pop() : String(error);
+    console.error(`Failed to download/optimize image ${fileId}: ${reason}`);
+    // Keep the image from a previous import rather than dropping it over a network blip
+    if (await fs.stat(destPath).then(() => true, () => false)) {
+      console.error(`  Keeping the previously imported ${path.basename(destPath)}`);
+      return true;
+    }
     return false;
   }
 }
@@ -264,7 +279,8 @@ async function main() {
     }
 
     // Parse features (combining the 3 columns)
-    const keyFeatures = [row[11], row[12], row[13]].filter(Boolean);
+    // Drop numbering learners type themselves ("1. ", "2) ") since the page numbers features
+    const keyFeatures = [row[11], row[12], row[13]].filter(Boolean).map((f) => f.replace(/^\s*\d+\s*[.)]\s*/, ''));
 
     // Capture optional booking link if the form includes that column
     const bookingLink = bookingHeaderIndex >= 0 ? (row[bookingHeaderIndex] || '') : '';
@@ -291,10 +307,10 @@ async function main() {
         keyFeatures,
         biggestChallenge: row[14] || '',
         futurePlans: row[15] || '',
-        techStack: parseList(row[18]),
+        techStack: parseList((row[18] || '').replace(/;/g, ',')),
         aiUsage: parseAiUsage(row[16]),
-        liveUrl: row[23] || '',
-        repositoryUrl: row[24] || '',
+        liveUrl: normalizeUrl(row[23]),
+        repositoryUrl: normalizeUrl(row[24]),
         requiresLogin: !!requiresLogin,
         demoCredentials,
         screenshots: {
@@ -303,14 +319,14 @@ async function main() {
         },
         heroGraphic: heroGraphicPath || undefined,
         bookingLink: bookingLink || undefined,
-        videoUrl: (videoHeaderIndex >= 0 ? row[videoHeaderIndex] : '') || undefined,
+        videoUrl: normalizeUrl(videoHeaderIndex >= 0 ? row[videoHeaderIndex] : '') || undefined,
       },
       proudestAccomplishment: row[19] || '',
       lessonLearned: row[20] || '',
       links: {
-        github: row[25] || '',
-        linkedin: row[26] || '',
-        portfolio: row[27] || '',
+        github: normalizeUrl(row[25]),
+        linkedin: normalizeUrl(row[26]),
+        portfolio: normalizeUrl(row[27]),
       },
       publishing: {
         approved: true,

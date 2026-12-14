@@ -119,7 +119,7 @@
         "password": "marcuspass"
       },
       "screenshots": {
-        "desktop": "/presenters/michael-sprague/desktop.webp",
+        "desktop": "https://raw.githubusercontent.com/Mic-Sp/RaterReady/main/samples/landing_page_large.png",
         "mobile": "/presenters/michael-sprague/mobile.webp"
       },
       "videoUrl": "https://youtu.be/hpC7NWl0dDE"
@@ -374,12 +374,335 @@
         "desktop": "/presenters/lance-gonzalez/desktop.webp",
         "mobile": "/presenters/lance-gonzalez/mobile.webp"
       },
-      "videoUrl": "https://youtu.be/90xFvV1Zj3c"
+      "videoUrl": "https://youtu.be/Osgujl7vqyY"
     },
     "links": {
       "github": "https://github.com/LanceCodes1",
       "linkedin": "https://www.linkedin.com/in/lance-o-gonzalez/",
       "portfolio": "https://lance-gonzalez-portfolio.vercel.app/"
+    },
+    "publishing": {
+      "approved": true,
+      "displayOrder": 0,
+      "permissions": []
+    }
+  },
+  {
+    "id": "omar-saleh",
+    "slug": "omar-saleh",
+    "name": "Omar Saleh",
+    "bio": "I have a background in medicine, with a medical degree and a Physician Executive MBA. I'm passionate about combining healthcare and technology to solve complex problems, improve efficiency, and build innovative solutions. Outside of work, I enjoy playing guitar and piano, following sports, and challenging myself with puzzles. I thrive on problems that call for critical thinking, creativity, and a fresh perspective.",
+    "headshot": "/presenters/omar-saleh/headshot.webp",
+    "proudestAccomplishment": "I'm most proud of My Discrepancies. RENEW 360 reads a person's scattered medical records and shows exactly where they disagree. For example, it can catch an addiction treatment medication that's on a release summary but missing from the next clinic's list, a gap that can lead to overdose. Every discrepancy links back to the original lines in each document, so it's something a person can trust and bring to their doctor. It turns a stack of confusing paperwork into clear questions that could protect someone's health.",
+    "lessonLearned": "Simpler is better. As I built RENEW 360, I added features like a separate document comparison tool, a \"What's Missing\" page, a healthcare journey timeline and an appointment checklist. When I tested the app as a user would, I saw they made it more confusing, not more helpful. Removing them made the core of the app, finding where your records disagree, much clearer. A focused app that does one thing well beats one that tries to do everything.",
+    "project": {
+      "name": "Renew Health",
+      "tagline": "RENEW Health supports formerly incarcerated individuals transitioning back into their communities by identifying gaps and discrepancies in medical records, empowering patients and clinicians with clearer health information to ensure continuity of care and better health outcomes.",
+      "category": "Health and Wellness",
+      "targetAudience": "Formerly incarcerated individuals navigating healthcare during re-entry, along with physicians, clinicians, case managers, and re-entry support organizations working to ensure continuity of care and address gaps in medical records.",
+      "problem": "Formerly incarcerated individuals often face significant challenges navigating the healthcare system during re-entry, including fragmented medical records, missing health information, and gaps in continuity of care. These issues can lead to delayed diagnoses, duplicated testing, medication errors, and unmet healthcare needs. Patients may struggle to understand their medical history, while physicians and clinicians often lack a complete picture of their health. RENEW Health addresses these challenges by using technology to identify discrepancies, highlight missing information, and make medical records easier to understand for both patients and providers, supporting informed clinical decisions, better care coordination, and improved health outcomes during re-entry.",
+      "keyFeatures": [
+        "My Discrepancies, which shows where your records disagree RENEW 360 compares all of a person's medical records and lists every place they disagree, change, or leave something out. For example, it catches a medication on a release summary that's missing from the next clinic's list. Each discrepancy shows the original lines from both documents side by side, explains why it may matter, rates its priority, and suggests questions to ask a healthcare professional. It can only be marked Resolved after the person records who confirmed the correct information.",
+        "One-click document analysis with a built-in reader plus AI\nPeople upload discharge papers, visit notes and lab reports as PDFs or photos. One \"Analyze Medical Document\" button runs RENEW's own reader in the browser, then an AI read for notes written in sentences rather than lists. Each document then shows a summary of its medications, allergies, diagnoses and follow-up instructions, and every finding is tied to the exact quote it came from. Any AI finding that can't be matched to a quote in the document is thrown out, so the AI can't add anything the record doesn't say.",
+        "Health Passport and Ren, which turn records into action The Health Passport is a one-page health summary to print or save as a PDF for any doctor or pharmacist. It includes name, date of birth, insurance, conditions, medications, allergies, and what the records show. Ren, a friendly stethoscope helper on every page, answers questions about the person's records in plain language, explains medical terms, and guides them around the app. Ren never diagnoses or gives treatment advice, and points to 911 or 988 in an emergency."
+      ],
+      "biggestChallenge": "Turning messy records into one reliable picture. RENEW has to read PDFs and photos, pull medications, allergies, and diagnoses from both organized lists and free-text notes, then compare every record to find discrepancies. Each step depends on the one before it. A built-in reader handles lists, AI handles notes, and every finding must quote its source or it is dropped, so the discrepancies RENEW shows are traceable back to the original record.",
+      "futurePlans": "I would make RENEW 360 HIPAA-ready so people could use it with real records. That means moving data from the browser to an encrypted server, adding secure logins with two-factor authentication and audit logs, and using an AI provider that signs a business associate agreement. Because many users are in addiction treatment, I would add consent controls for 42 CFR Part 2. Next, I would let people pull records directly from clinics through FHIR instead of uploading paper.",
+      "techStack": [
+        "React",
+        "TypeScript",
+        "JavaScript",
+        "Next.js",
+        "Node.js",
+        "OpenAI API",
+        "Tailwind CSS",
+        "Vercel"
+      ],
+      "aiUsage": [
+        "Planning",
+        "UI Design",
+        "Code Generation",
+        "Debugging",
+        "Learning Concepts",
+        "Testing"
+      ],
+      "liveUrl": "https://renew-360.vercel.app/",
+      "repositoryUrl": "https://github.com/osaleh28/renew-360",
+      "requiresLogin": true,
+      "demoCredentials": {
+        "username": "demo@email.com",
+        "password": "demo123"
+      },
+      "screenshots": {
+        "desktop": "/presenters/omar-saleh/desktop.webp",
+        "mobile": "/presenters/omar-saleh/mobile.webp"
+      },
+      "videoUrl": "https://share.descript.com/view/uZKKC6ws3Fy"
+    },
+    "links": {
+      "github": "https://github.com/osaleh28/renew-360",
+      "linkedin": "https://www.linkedin.com/in/omar-saleh-md/",
+      "portfolio": "https://www.omarsalehmd.com/"
+    },
+    "publishing": {
+      "approved": true,
+      "displayOrder": 0,
+      "permissions": []
+    }
+  },
+  {
+    "id": "brandon-arrington",
+    "slug": "brandon-arrington",
+    "name": "Brandon Arrington",
+    "bio": "My name is Brandon Arrignton, and I am an aspiring software engineer with a passion for technology, artificial intelligence, and solving real-world problems. Through Next Chapter, I have developed my technical skills while discovering how technology can create meaningful opportunities and positive social change. I enjoy building innovative, accessible solutions that empower people, break down barriers, and make a difference in their lives.",
+    "headshot": "/presenters/brandon-arrington/headshot.webp",
+    "proudestAccomplishment": "I am most proud of building a working, human-centered prototype that connects Myra’s live avatar and voice with a legal-information interface. The English and Spanish interactions and genuine guided tour make the accessibility goal tangible, while keeping fictional data and legal limitations clear.",
+    "lessonLearned": "AI can accelerate development, but it cannot replace verification. Clear requirements, small checkpoints, independent testing and review helped me catch errors, protect working features, and keep demonstrated behavior separate from future plans.",
+    "project": {
+      "name": "Project Second Chance",
+      "tagline": "Project Second Chance makes the law easier to understand through Myra, an adaptive AI assistant designed to meet people where they are, simplify complex legal information, automate time-consuming tasks, and provide personalized support regardless of their financial circumstances.",
+      "category": "Legal Help",
+      "targetAudience": "People navigating legal challenges, particularly those who cannot afford legal representation, struggle to understand legal terminology, or need personalized support to understand their rights, explore their options, and make informed decisions.",
+      "problem": "The legal system can be overwhelming, expensive, and difficult to navigate, especially for people who cannot afford legal representation or struggle to understand complex legal terminology. Many individuals are unaware of their rights, available resources, and the steps they can take to protect themselves, which can affect their employment, housing, and future opportunities. Project Second Chance addresses these barriers through Myra, an adaptive AI assistant designed to simplify legal information, automate document analysis, and provide personalized support based on each individual's needs and level of understanding. The goal is to make legal information more accessible and help people make informed decisions with greater confidence, regardless of their financial circumstances.",
+      "keyFeatures": [
+        "Myra is an interactive AI assistant designed to adapt to each user's level of understanding, explain legal concepts in plain language, and provide personalized support through text and voice.",
+        "Guided document assistance walks users through a sample employment notice, breaks the review into manageable steps, and helps them check information rather than relying on an automatic legal conclusion. The capstone uses fictional demonstration documents.",
+        "Guided next steps: Myra explains the action-plan interface and points users toward legal resources and qualified help. Users review information and decide what to do; the demonstration does not show a personalized court-document plan or automatic sending or filing."
+      ],
+      "biggestChallenge": "The biggest challenge has been building an AI assistant that is conversational, adaptable, and trustworthy while handling sensitive legal information. This requires balancing accurate legal information, automated document analysis, personalized interactions, data privacy, and real-time responsiveness while minimizing AI hallucinations and ensuring Myra recognizes her limitations rather than providing misleading legal guidance.",
+      "futurePlans": "I would expand Myra's conversational abilities, multilingual support, and intelligent automation to create a more personalized and accessible experience. I would also broaden her legal knowledge, strengthen document analysis, introduce proactive deadline reminders, and build connections to affordable legal resources. My ultimate goal is to develop Myra into a reliable, accessible legal companion that supports people throughout their legal journey.",
+      "techStack": [
+        "React",
+        "TypeScript",
+        "JavaScript",
+        "Node.js",
+        "Express",
+        "Vite",
+        "SQLite",
+        "Anam (Myra’s live avatar and voice)",
+        "Vitest",
+        "Playwright",
+        "Git/GitHub"
+      ],
+      "aiUsage": [
+        "Planning",
+        "UI Design",
+        "Architecture",
+        "Code Generation",
+        "Debugging",
+        "Documentation",
+        "Learning Concepts",
+        "Testing",
+        "Refactoring"
+      ],
+      "liveUrl": "https://github.com/barrin5514-ship-it/Project-Second-Chance.git",
+      "repositoryUrl": "https://github.com/barrin5514-ship-it/Project-Second-Chance.git",
+      "requiresLogin": true,
+      "screenshots": {
+        "desktop": "/presenters/brandon-arrington/desktop.webp",
+        "mobile": "/presenters/brandon-arrington/mobile.webp"
+      },
+      "videoUrl": "https://youtu.be/jnR4yZcfNzc"
+    },
+    "links": {
+      "github": "https://github.com/barrin5514-ship-it",
+      "linkedin": "https://www.linkedin.com/in/brandon-arrington-bb5247160",
+      "portfolio": "https://BrandonArrington.dev"
+    },
+    "publishing": {
+      "approved": true,
+      "displayOrder": 0,
+      "permissions": []
+    }
+  },
+  {
+    "id": "amber-goding",
+    "slug": "amber-goding",
+    "name": "Amber Goding",
+    "bio": "I'm Amber Goding, a full-stack developer and AI-augmented builder with a bachelor's degree in Communication and dual minors in Business Administration and Business Management. I'm passionate about combining technology, creativity, and strategic thinking to solve real-world problems, streamline processes, and create meaningful solutions that positively impact others. Outside of technology, I enjoy strategic couponing and tutoring, both of which reflect my analytical mindset, resourcefulness, patience, and enthusiasm for continuous learning.",
+    "headshot": "/presenters/amber-goding/headshot.webp",
+    "proudestAccomplishment": "I am most proud of transforming a complex, real-world social problem into a purposeful technological solution with the potential to positively impact individuals navigating reentry. SteadRoute represents the culmination of my technical education, AI engineering skills, creativity, and problem-solving abilities. Beyond building an application, I am proud of my ability to approach development from both a technical and human-centered perspective, prioritizing accessibility, usability, data integrity, and the unique needs of an often underserved population.",
+    "lessonLearned": "One of the most valuable lessons I learned is that successful application development requires more than technical functionality; it requires a deep understanding of the problem and the people experiencing it. AI can significantly accelerate development, but its effectiveness depends on thoughtful planning, clear instructions, continuous verification, and intentional human oversight. Building a meaningful solution requires knowing not only how to implement a feature, but also why it matters.",
+    "project": {
+      "name": "SteadRoute",
+      "tagline": "SteadRoute empowers individuals preparing for reentry to discover transitional housing that aligns with their unique needs, goals, and circumstances, reducing barriers to housing stability and supporting successful community reintegration.",
+      "category": "Housing",
+      "targetAudience": "Individuals preparing for release from incarceration, formerly incarcerated individuals seeking transitional housing, and reentry professionals who assist with housing placement and successful community reintegration.",
+      "problem": "Individuals preparing for release from incarceration often struggle to find transitional housing that accommodates their specific needs and circumstances. Housing information is frequently fragmented, outdated, inconsistent, or inaccessible to individuals within correctional facilities. Critical details, such as eligibility requirements, program costs, treatment services, employment expectations, restrictions, and savings requirements, can be difficult to locate and compare. SteadRoute addresses these barriers by centralizing transitional housing information and supporting informed decision-making, helping individuals establish a stronger foundation for housing stability, independence, and successful reentry.",
+      "keyFeatures": [
+        "Centralized Transitional Housing Discovery — A dedicated platform that brings transitional housing opportunities and essential program information together in one accessible location, reducing the need to navigate multiple disconnected resources.",
+        "Personalized Search and Filtering — Enables individuals to identify and compare housing opportunities based on their unique circumstances, eligibility, personal needs, preferences, and reentry goals.",
+        "AI-Powered Resource Extraction and Human Verification — Uses AI to transform unstructured housing program information into standardized, structured listings while incorporating human review to promote accuracy, consistency, and reliability."
+      ],
+      "biggestChallenge": "One of the biggest challenges was addressing the lack of standardized transitional housing information. Housing providers present information differently and frequently omit critical details. Designing a system that can extract, organize, and present this information consistently while preventing AI from inventing missing information requires balancing automation, data integrity, usability, and human oversight.",
+      "futurePlans": "I would expand SteadRoute's housing database, develop a provider portal for organizations to manage listings and update availability, and further develop a correctional facility tablet interface. I would also prioritize usability testing with individuals preparing for reentry, returning citizens, housing providers, and reentry professionals to ensure the platform addresses their real-world needs.",
+      "techStack": [
+        "JavaScript",
+        "Node.js",
+        "Express",
+        "PostgreSQL",
+        "Neon",
+        "Railway",
+        "Prisma 7",
+        "Helmet",
+        "OTPAuth",
+        "Playwright",
+        "PGlite"
+      ],
+      "aiUsage": [
+        "Planning",
+        "UI Design",
+        "Architecture",
+        "Code Generation",
+        "Debugging",
+        "Documentation",
+        "Learning Concepts",
+        "Testing",
+        "Refactoring"
+      ],
+      "liveUrl": "https://steadroute-production.up.railway.app/",
+      "repositoryUrl": "https://github.com/amber-goding/SteadRoute",
+      "requiresLogin": false,
+      "screenshots": {
+        "desktop": "/presenters/amber-goding/desktop.webp",
+        "mobile": "/presenters/amber-goding/mobile.webp"
+      },
+      "videoUrl": "https://ambergoding.com/"
+    },
+    "links": {
+      "github": "https://github.com/amber-goding",
+      "linkedin": "https://www.linkedin.com/in/amber-goding/",
+      "portfolio": "https://ambergoding.com/"
+    },
+    "publishing": {
+      "approved": true,
+      "displayOrder": 0,
+      "permissions": []
+    }
+  },
+  {
+    "id": "jorge-alberto-bucio",
+    "slug": "jorge-alberto-bucio",
+    "name": "Jorge Alberto Bucio",
+    "bio": "I'm Jorge Bucio, a full-stack TypeScript engineer who spent 11 years in freight and fleet operations before training through The Last Mile and Columbia Business School's PAISE program. Operations taught me to build for real stakes, when schedules, money, and privacy are on the line. I enjoy interactive interfaces and practical builds, including a published VS Code extension, offline fleet tools with vision OCR, and budget-capped AI apps. What drives me is knowing how to put hard guardrails around AI, and when the right call is zero-storage, privacy-audited software with no AI at all.",
+    "headshot": "/presenters/jorge-alberto-bucio/headshot.webp",
+    "proudestAccomplishment": "Building something genuinely warm, calm, and well-crafted for people coming home after incarceration without trading away privacy, honesty, or accessibility. Reentry resources are usually cold PDFs or broken lists, while normal finance apps demand accounts and bank logins. I am proudest that Pocketstead feels tactile and thoughtful across desktop and mobile while running completely in the browser with zero accounts, zero tracking, exact integer-cent math that never misleads you about what is spendable today, printable sheets, and opt-in local encryption. Backing all of it with 3,600+ unit tests, nearly 3,000 Chromium and WebKit end-to-end tests, and full accessibility and security checks means it does not just look good for demo day, it actually holds up for the people it was built for.",
+    "lessonLearned": "Passing tests never replace clicking through the real app with your own eyes. Automated unit, security, and end-to-end checks kept my financial math and privacy rules rock solid, but they did not catch when the UI quietly drifted from my design prototype. Real quality took both: strict automated guardrails for the rules that cannot break, paired with side-by-side visual review and actually using every flow like a real person would.",
+    "project": {
+      "name": "PocketStead",
+      "tagline": "Pocketstead helps people coming home from incarceration make every dollar last, turning cash, release cards, and upcoming bills into a free, private, printable day-by-day plan that spots shortfalls early and shows what to do next, with no sign-up or tracking.",
+      "category": "Finance",
+      "targetAudience": "People returning home after incarceration managing tight cash, prepaid release cards, and early bills upon release, plus the family members, caseworkers, and reentry advocates helping them build a private, printable plan.",
+      "problem": "People coming home from incarceration walk into a financial tightrope with almost no margin for error: little cash on hand, prepaid release cards with hidden fees, bills due before a first paycheck clears, and old debt or credit issues waiting behind them.\n\nStandard budgeting apps fail in this moment. They demand accounts, bank logins, and cloud storage that are unsafe on a shared library or reentry-center computer, and they lump pending pay or locked balances into numbers you cannot actually spend today.\n\nWithout a private, plain-language way to see what is truly usable right now, spot the first day money may run short, and take clear steps on release cards, food help, and bill calls, a single fee or late check can wipe out someone's financial health.",
+      "keyFeatures": [
+        "Day-by-Day Spending Plan & Shortfall Detection: Keeps cash, release cards, and bank balances separate so only money actually usable today is counted, maps daily costs and upcoming bills across a calendar or list, compares balances with and without expected pay, and lets you test \"What if I buy it?\" or late-payday scenarios without changing your plan.",
+        "First-Week Action Guides & Built-In Helper (Wren): Step-by-step guides for release-card fees and cash-out options, local food help and benefits, credit card hardship call scripts, and reading a credit report or handling identity theft, paired with Wren, an on-device Q&A helper that answers plain-language questions and highlights the exact control to use next.",
+        "Zero-Account Privacy, Printable Plans & Safe Return: Runs completely in the browser with no accounts, bank logins, or tracking so nothing entered ever leaves the device. Prints any plan into a clean sheet to take offline, supports paper word or QR return codes, and offers optional encrypted saving on a personal device while keeping shared computers clean."
+      ],
+      "biggestChallenge": "Building a trustworthy money planner with zero backend, accounts, or network calls. Most apps rely on cloud accounts and default unknown amounts to zero, which misleads people living dollar to dollar. I built integer-cent math that keeps cash, release cards, bank funds, and expected pay separate under a strict Content Security Policy, then solved safe plan return across shared and personal devices with printable sheets, QR/word codes, and opt-in local encryption.",
+      "futurePlans": "First, I would add full support for more languages across every screen, printable sheet, call script, and Wren answer at the same plain reading level. Second, I would expand the verified ZIP-to-county food and benefits directory beyond California to more states. Third, I would add offline caching so the guide opens without cell service after one visit, and run usability tests with returning citizens and reentry caseworkers on older phones and library printers.",
+      "techStack": [
+        "React",
+        "TypeScript",
+        "JavaScript",
+        "PostgreSQL",
+        "Tailwind CSS",
+        "Docker",
+        "Vercel",
+        "Vite+",
+        "Playwright",
+        "GSAP",
+        "Web Crypto API"
+      ],
+      "aiUsage": [
+        "Planning",
+        "UI Design",
+        "Architecture",
+        "Code Generation",
+        "Debugging",
+        "Documentation",
+        "Learning Concepts",
+        "Testing"
+      ],
+      "liveUrl": "https://first-week-home.vercel.app",
+      "repositoryUrl": "https://github.com/ZynzTehr/NC-Capstone",
+      "requiresLogin": false,
+      "screenshots": {
+        "desktop": "/presenters/jorge-alberto-bucio/desktop.webp",
+        "mobile": "/presenters/jorge-alberto-bucio/mobile.webp"
+      },
+      "videoUrl": "https://www.youtube.com/watch?v=g_u-Qvf8dZo"
+    },
+    "links": {
+      "github": "https://github.com/ZynzTehr",
+      "linkedin": "https://www.linkedin.com/in/jorge-alberto-bucio/",
+      "portfolio": "https://jorgebucio.com/"
+    },
+    "publishing": {
+      "approved": true,
+      "displayOrder": 0,
+      "permissions": []
+    }
+  },
+  {
+    "id": "stephen-christopher-johnson",
+    "slug": "stephen-christopher-johnson",
+    "name": "Stephen Christopher Johnson",
+    "bio": "I’m Stephen Johnson, a former tutor and a software developer training with Next Chapter. I built Virtual Caseworker, a prototype that helps people returning home from incarceration keep track of supervision requirements without putting their own goals on hold. I enjoy turning complicated processes into tools people can use, especially when the challenge is figuring out where AI can help and which decisions should stay with the person.",
+    "headshot": "",
+    "proudestAccomplishment": "I am proud that I am potentially capable of helping people across the country with planning for their best lives.",
+    "lessonLearned": "This project took me into a deep dive into governance automation.",
+    "project": {
+      "name": "Virtual Caseworker",
+      "tagline": "Virtual Caseworker helps people returning home from incarceration turn probation or parole paperwork into a clear plan without putting their own goals on hold.",
+      "category": "Productivity",
+      "targetAudience": "Virtual Caseworker is designed for adults returning home from incarceration on probation or parole, especially people juggling check-ins and required programs while trying to find work, go back to school, or learn a trade. It can also help reentry caseworkers support those goals when participants choose to share their plans and progress.",
+      "problem": "When people come home on probation or parole, they may have to piece together what’s required from paperwork, emails, and conversations. Keeping up with check-ins and required programs can mean putting goals like going back to school or learning a trade on hold. A calendar can remind someone when orientation is, but a reminder alone doesn’t give them a plan for meeting their requirements and making progress on their own goals.",
+      "keyFeatures": [
+        "Supervision notice review: Participants can upload a notice, see the requirements the app pulls out, and check them against the original before adding them to their plan.",
+        "Personal goal planning: Participants choose a goal, like becoming a barber, and break it into manageable steps alongside required check-ins and appointments.",
+        "Practical skill-building: Participants can practice skills that move them toward their goals, like writing an email to ask a barber school about evening classes."
+      ],
+      "biggestChallenge": "The hardest part was making AI useful without making it the authority on someone’s probation or parole. A misread date could mean missing a required appointment. I built a review step so participants can compare what the app extracts with the original notice and confirm what matches before using it in their plan. The app helps organize the information; it doesn’t decide what counts for supervision.",
+      "futurePlans": "I’d turn my barber-school prototype into a reusable career planning tool. Someone could start with “I want to be a barber,” compare training options by cost and schedule, and build a 30-, 60-, and 90-day plan around the commitments they already have. I’d test it with a reentry organization using fictional scenarios to see whether people leave knowing what to do next, like calling a school to confirm evening hours and total cost.",
+      "techStack": [
+        "React",
+        "TypeScript",
+        "JavaScript",
+        "Next.js",
+        "PostgreSQL",
+        "OpenAI API",
+        "Neon",
+        "Vercel"
+      ],
+      "aiUsage": [
+        "Planning",
+        "UI Design",
+        "Architecture",
+        "Code Generation",
+        "Debugging",
+        "Documentation",
+        "Learning Concepts",
+        "Testing",
+        "Refactoring"
+      ],
+      "liveUrl": "https://virtual-caseworker-kkxi8dj23-stevieceejay.vercel.app/",
+      "repositoryUrl": "https://github.com/stevieceejay/Virtual-Caseworker.git",
+      "requiresLogin": true,
+      "demoCredentials": {
+        "username": "stevieceejayts@gmail.com",
+        "password": "testbaby1212"
+      },
+      "screenshots": {
+        "desktop": "",
+        "mobile": ""
+      },
+      "videoUrl": "https://youtu.be/nbCTINENAJk"
+    },
+    "links": {
+      "github": "https://github.com/stevieceejay",
+      "linkedin": "https://www.linkedin.com/in/stephen-cj-johnson",
+      "portfolio": "https://virtual-caseworker-kkxi8dj23-stevieceejay.vercel.app/"
     },
     "publishing": {
       "approved": true,
