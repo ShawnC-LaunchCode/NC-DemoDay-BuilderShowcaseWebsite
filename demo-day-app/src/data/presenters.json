@@ -122,7 +122,7 @@
         "desktop": "https://raw.githubusercontent.com/Mic-Sp/RaterReady/main/samples/landing_page_large.png",
         "mobile": "/presenters/michael-sprague/mobile.webp"
       },
-      "videoUrl": "https://youtu.be/hpC7NWl0dDE"
+      "videoUrl": "https://youtu.be/_tFzKZRtgLE"
     },
     "links": {
       "github": "https://github.com/Mic-Sp/",
@@ -150,9 +150,9 @@
       "targetAudience": "Young adults ages 18–30 impacted by the justice system, particularly those navigating reentry, completing workforce development programs, or pursuing nontraditional career pathways who face barriers to meaningful employment and economic mobility.",
       "problem": "Young adults impacted by the justice system often face significant barriers to employment, even after completing education, leadership, or workforce development programs. Opportunities are scattered across multiple platforms, eligibility requirements are often unclear, and traditional hiring practices undervalue lived experience and transferable skills. Many young people also lack access to professional networks, personalized career guidance, and interview preparation. OpenRaiz addresses these gaps by bringing relevant opportunities into one accessible platform and using AI to help young adults understand their qualifications, articulate their strengths, and navigate the job search with greater confidence and independence.",
       "keyFeatures": [
-        "Curated Opportunity Hub",
-        "AI-Powered Job Fit Analysis",
-        "AI Interview Coach"
+        "Curated Opportunity Hub - A centralized, searchable database of jobs, internships, fellowships, and other opportunities that welcome or value lived experience, with filters for location, compensation, and opportunity type.",
+        "AI-Powered Job Fit Analysis - Helps users understand how their skills, interests, and lived experiences align with specific opportunities, identify transferable skills, and recognize areas for professional growth.",
+        "AI Interview Coach - Provides personalized interview practice and constructive feedback, helping users articulate their strengths, navigate challenging questions, and build confidence."
       ],
       "biggestChallenge": "My biggest challenge was designing AI features that provide meaningful, personalized career guidance without reinforcing existing hiring biases or making assumptions about someone’s background. I had to think critically about prompt engineering, AI guardrails, and how to translate complex job requirements into accessible, actionable guidance while preserving user dignity and agency.",
       "futurePlans": "I would build personalized user profiles, AI-powered opportunity matching, and an application tracking dashboard. I would also develop an employer and community partner portal to expand the opportunity pipeline and conduct user testing with justice-impacted young adults to ensure the platform reflects their actual needs and experiences.",
@@ -161,7 +161,10 @@
         "JavaScript",
         "Next.js",
         "PostgreSQL",
+        "OpenAI API",
+        "Anthropic API",
         "Neon",
+        "Vercel",
         "Prisma"
       ],
       "aiUsage": [
@@ -181,7 +184,7 @@
         "desktop": "/presenters/hernan-carvente-martinez/desktop.webp",
         "mobile": "/presenters/hernan-carvente-martinez/mobile.webp"
       },
-      "videoUrl": "https://www.youtube.com/watch?v=tIeltWgpwrU"
+      "videoUrl": "https://youtu.be/JhzA3RUJ6g8?si=EgpsmTFKRSVsdD3r"
     },
     "links": {
       "github": "https://github.com/hcarvente",
@@ -631,7 +634,7 @@
         "desktop": "/presenters/jorge-alberto-bucio/desktop.webp",
         "mobile": "/presenters/jorge-alberto-bucio/mobile.webp"
       },
-      "videoUrl": "https://www.youtube.com/watch?v=g_u-Qvf8dZo"
+      "videoUrl": "https://youtu.be/YkUe_kOpYJk"
     },
     "links": {
       "github": "https://github.com/ZynzTehr",
@@ -650,7 +653,7 @@
     "name": "Stephen Christopher Johnson",
     "bio": "I’m Stephen Johnson, a former tutor and a software developer training with Next Chapter. I built Virtual Caseworker, a prototype that helps people returning home from incarceration keep track of supervision requirements without putting their own goals on hold. I enjoy turning complicated processes into tools people can use, especially when the challenge is figuring out where AI can help and which decisions should stay with the person.",
     "headshot": "",
-    "proudestAccomplishment": "I am proud that I am potentially capable of helping people across the country with planning for their best lives.",
+    "proudestAccomplishment": "I’m most proud of turning a problem I experienced during reentry into a working app. When I was pursuing software training, I saw how hard it could be to keep working toward a personal goal while meeting supervision requirements. I built Virtual Caseworker so someone like Jason can compare the app’s summary with his original orientation notice, then take a step toward becoming a barber. The AI helps him organize the information, but it doesn’t decide what counts for supervision or what goal he should pursue. I’m proud that I built something that makes room for both what a person has to do and what they want to do with their life.",
     "lessonLearned": "This project took me into a deep dive into governance automation.",
     "project": {
       "name": "Virtual Caseworker",
