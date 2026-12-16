@@ -712,5 +712,85 @@
       "displayOrder": 0,
       "permissions": []
     }
+  },
+  {
+    "id": "michael-mcgrain",
+    "slug": "michael-mcgrain",
+    "name": "Michael McGrain",
+    "bio": "I’m Michael McGrain, a full-stack software engineer and coding instructor with a background in systems, security  and networking. I enjoy building tools that make complicated systems easier to use and teaching people how to build their own. My latest project, Ava First 72, is a voice assistant prototype that helps people navigating reentry find local resources and figure out their next step.",
+    "headshot": "/presenters/michael-mcgrain/headshot.webp",
+    "proudestAccomplishment": "My proudest accomplishment is transforming my lived experience into a technology solution that has the potential to change other people's lives. Technically, I'm proud of integrating real-time conversational AI, intelligent resource matching, and multiple data sources into a single, accessible platform.\n\nBut beyond the engineering, what matters most is that AVA has a purpose. I've taken challenges that I personally experienced and used the skills I've developed as a software engineer to build something that could help others overcome those same barriers.\n\nThis is more than a capstone project to me. It's the foundation of something I intend to continue building, expanding, and bringing into communities where it can make a meaningful difference.",
+    "lessonLearned": "The most important lesson I learned is that building an AI-powered application is not just about making AI intelligent, but making it trustworthy. When people depend on your technology for essential resources, accuracy, verification, and accountability are critical. AI is incredibly powerful, but responsible engineering requires reliable data, intentional safeguards, thorough testing, and continuous feedback. A technically impressive solution means very little if it fails the people it was designed to help.",
+    "project": {
+      "name": "AVA Connect",
+      "tagline": "AVA transforms the search for help into a connection to hope, using AI to guide people to essential resources, deliver personalized referrals, and follow up to ensure no one falls through the cracks.",
+      "category": "Community",
+      "targetAudience": "AVA serves individuals and families facing hardship, homelessness, incarceration reentry, addiction recovery, financial instability, or other life challenges who need a compassionate, accessible connection to essential community resources.",
+      "problem": "Thousands of people struggle to access essential services because community resources are fragmented, information is outdated, and existing helplines are often overwhelmed or unavailable. For someone leaving incarceration, experiencing homelessness, battling addiction, or facing financial hardship, the inability to find help at a critical moment can have devastating consequences. AVA bridges this gap through accessible, AI-powered conversations, personalized resource navigation, and direct referrals. Unlike traditional resource directories, AVA is designed to follow up with individuals to confirm whether they received the help they needed, improving resource accuracy and accountability. Our goal is not simply to provide information, but to turn requests for help into meaningful connections.",
+      "keyFeatures": [
+        "24/7 AI-Powered Resource Navigation: AVA uses natural voice and text conversations to understand each individual's unique circumstances and connect them with relevant community resources, providing personalized guidance without the barriers of navigating complex directories or waiting on hold.",
+        "Personalized Resource Matching and Direct Referrals: AVA identifies relevant services based on an individual's location, circumstances, eligibility, and immediate needs, then delivers actionable referrals directly via SMS, including contact information, addresses, and next steps.",
+        "Closed-Loop Referrals and Continuous Follow-Up: AVA follows up with individuals after referrals to confirm whether they received the help they needed, identify unresolved barriers, and offer alternative resources. This feedback improves resource accuracy, measures real-world outcomes, and helps prevent individuals from falling through the cracks."
+      ],
+      "biggestChallenge": "The biggest challenge is ensuring the accuracy and reliability of AI-generated referrals when people depend on them for essential needs. AVA must minimize hallucinations, navigate constantly changing resource availability, protect sensitive user information, and maintain natural, low-latency conversations. Building a trustworthy system requires grounding AI responses in reliable data, validating referrals, and incorporating real-world feedback through continuous follow-up.",
+      "futurePlans": "I would build a public-facing resource portal and mobile app where individuals can search resources, speak or text with AVA, and securely access their referral history. I would implement automated follow-ups to confirm successful referrals, develop integrations with service providers for real-time resource availability, and establish community partnerships to pilot AVA with real users and measure its impact.",
+      "techStack": [
+        "React",
+        "TypeScript",
+        "JavaScript",
+        "Node.js",
+        "Express",
+        "PostgreSQL",
+        "OpenAI API",
+        "OpenAI Realtime API",
+        "WebRTC",
+        "WebSockets",
+        "Vite",
+        "Prisma ORM",
+        "Zod",
+        "SQLite",
+        "Twilio",
+        "SIP",
+        "OpenTripPlanner",
+        "OpenStreetMap",
+        "Nominatim",
+        "GTFS-Realtime",
+        "Nginx",
+        "Linux",
+        "GitHub Actions (CI/CD)",
+        "Hostinger VPS"
+      ],
+      "aiUsage": [
+        "Planning",
+        "UI Design",
+        "Architecture",
+        "Code Generation",
+        "Debugging",
+        "Documentation",
+        "Testing"
+      ],
+      "liveUrl": "https://projects.nullcorp.dev/ava-first-72/",
+      "repositoryUrl": "https://github.com/mrmcgrain/ava-first-72",
+      "requiresLogin": true,
+      "demoCredentials": {
+        "username": "username nextChapter",
+        "password": "classOF2026!"
+      },
+      "screenshots": {
+        "desktop": "/presenters/michael-mcgrain/desktop.webp",
+        "mobile": "/presenters/michael-mcgrain/mobile.webp"
+      },
+      "videoUrl": "https://TBA.com"
+    },
+    "links": {
+      "github": "https://github.com/mrmcgrain",
+      "linkedin": "https://www.linkedin.com/in/michaelrmcgrain/",
+      "portfolio": "https://michaelmcgrain.com/"
+    },
+    "publishing": {
+      "approved": true,
+      "displayOrder": 0,
+      "permissions": []
+    }
   }
 ]
