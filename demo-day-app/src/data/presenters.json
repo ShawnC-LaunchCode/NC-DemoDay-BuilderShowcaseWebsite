@@ -1,141 +1,5 @@
 [
   {
-    "id": "kendra-hartnett",
-    "slug": "kendra-hartnett",
-    "name": "Kendra Hartnett",
-    "bio": "I'm Kendra Hartnett, a full-stack developer, creative thinker, and AI-augmented builder who loves turning ideas into reality. My journey into technology hasn't been traditional; it started with choosing to give myself a second chance, stepping outside my comfort zone, and discovering what I'm capable of. I bring curiosity, creativity, and determination to everything I build, combining engineering and imagination to create meaningful solutions. I'm passionate about technology, AI, continuous learning, and pushing the boundaries of what's possible.",
-    "headshot": "/presenters/kendra-hartnett/headshot.webp",
-    "proudestAccomplishment": "My proudest accomplishment is taking Pondroot from an idea rooted in a real-world problem to a deployed, full-stack application with a clear mission and a foundation for future growth. I proved to myself that I could take on a complex project, learn what I didn't know, work through difficult technical challenges, and build something that has the potential to make a meaningful difference.",
-    "lessonLearned": "The biggest lesson I've learned is that building software isn't just about getting code to work. It's about making thoughtful decisions, testing assumptions, prioritizing security, recognizing limitations, and knowing when something isn't ready. AI can accelerate development, but accountability, critical thinking, and the responsibility for what you ship will always belong to the builder.",
-    "project": {
-      "name": "Pondroot",
-      "tagline": "Pondroot uses AI to help people impacted by the justice system recognize their strengths and navigate online hiring with confidence, with a vision to become a trusted bridge between overlooked talent and real employment opportunities.",
-      "category": "Employment",
-      "targetAudience": "Pondroot is designed for people impacted by the justice system, especially those returning home after incarceration, who want to turn their experience into a résumé, navigate online hiring, and get a fair chance at a job.",
-      "problem": "People returning home after incarceration often face barriers before they get a chance to show what they can do. Online applications, gaps in work history, résumé expectations, and automated screening can make valuable skills and experience easy to overlook. Many job seekers lack clear guidance on how to describe their strengths, navigate online hiring, or find employers willing to give them a fair chance. Pondroot helps people recognize their skills, build a résumé that reflects their experience, and prepare to apply with confidence. Its next step is to build relationships with trusted employers and community partners who can connect that preparation to real job opportunities.",
-      "keyFeatures": [
-        "AI-Assisted Employment Readiness — Helps candidates identify transferable skills, recognize their strengths, and prepare to communicate their professional value.",
-        "Résumé Building and Management — Gives candidates tools to create, edit, and manage professional résumés.",
-        "Rooted Network Foundation — Establishes the groundwork for verified employer partnerships, opportunity records, and trusted connections between candidates and employers."
-      ],
-      "biggestChallenge": "My biggest technical challenge was grounding AI résumé suggestions in the user’s own experience. I built a workflow that links suggestions to the source details and requires user approval before exporting an AI-assisted résumé. I also implemented email verification and server-side access controls to protect saved work. Testing the full workflow taught me that release readiness depends on how those safeguards work together in production.",
-      "futurePlans": "With another month, I would focus on a small Rooted Network pilot with verified employers and community partners. I’d build on Pondroot’s preparation tools to help candidates find relevant openings and choose when to share their skills and résumé. I’d test that journey with real users, using their feedback to turn employment readiness into trusted connections and a fair chance at a job.",
-      "techStack": [
-        "React",
-        "TypeScript",
-        "JavaScript",
-        "Next.js",
-        "Node.js",
-        "PostgreSQL",
-        "Anthropic API",
-        "Tailwind CSS",
-        "Neon",
-        "Vercel",
-        "Prisma",
-        "Zod"
-      ],
-      "aiUsage": [
-        "Planning",
-        "UI Design",
-        "Architecture",
-        "Code Generation",
-        "Debugging",
-        "Documentation",
-        "Learning Concepts",
-        "Testing",
-        "Refactoring"
-      ],
-      "liveUrl": "https://pondroot.com/",
-      "repositoryUrl": "https://github.com/kendrahartnett/capstone-pondroot",
-      "requiresLogin": false,
-      "screenshots": {
-        "desktop": "/presenters/kendra-hartnett/desktop.webp",
-        "mobile": "/presenters/kendra-hartnett/mobile.webp"
-      },
-      "videoUrl": "https://youtu.be/2DC-cSVl5xU"
-    },
-    "links": {
-      "github": "https://github.com/kendrahartnett",
-      "linkedin": "https://www.linkedin.com/in/kendrahartnett/",
-      "portfolio": "https://kendrahartnett.com/"
-    },
-    "publishing": {
-      "approved": true,
-      "displayOrder": 0,
-      "permissions": []
-    }
-  },
-  {
-    "id": "michael-sprague",
-    "slug": "michael-sprague",
-    "name": "Michael Sprague",
-    "bio": "I’m Michael Sprague, a full-stack developer and AI technical specialist building secure, practical tools for AI workflows and the modern web. Drawing on a business background, hands-on AI model evaluation, cybersecurity labs, and an interest in hybrid quantum-classical modeling, I enjoy bridging human judgment with reliable software systems. Whether building full-stack apps like RaterReady or writing backend tools in Python, I focus on solving complex problems with resilient architecture.",
-    "headshot": "/presenters/michael-sprague/headshot.webp",
-    "proudestAccomplishment": "I am most proud of translating complex RLHF evaluation standards into a structured, self-paced learning product from scratch. Drawing on my hands-on experience evaluating AI models, I architected a clear progression from diagnostic placement and split-screen calibration labs to timed qualification exams. Seeing domain knowledge turn into a cohesive Next.js and PostgreSQL application that helps credentialed learners break into remote AI work is the highlight of the build.",
-    "lessonLearned": "Upfront planning is essential so you do not have to rework connected areas of the application later. When curriculum modules, exam states, and grading logic depend on the same data models, rushing into code creates costly ripple effects. Defining clear schemas and user flows early kept development moving smoothly.",
-    "project": {
-      "name": "RaterReady",
-      "tagline": "RaterReady is a free, self-paced training and qualification platform that prepares justice-impacted talent for remote AI evaluation and RLHF careers.",
-      "category": "Employment",
-      "targetAudience": "Justice-impacted graduates of prison college or coding programs who hold strong degrees and certificates, but need practical, verifiable AI evaluation experience and a fast path to remote income.",
-      "problem": "Formerly incarcerated job seekers with technical training or college degrees are caught between standard entry-level reentry jobs (where they are deemed overqualified) and skill-aligned professional roles (where conventional hiring filters and credential gaps block entry). This lack of visible, competency-based pathways forces skilled talent into severe underemployment and stalls economic reintegration.",
-      "keyFeatures": [
-        "Split-Screen RLHF Calibration Labs: Mirrors production annotation tools by pairing side-by-side model comparisons with untimed practice and instant, rubric-backed feedback on every rating.",
-        "Timed Qualification Exams & Hybrid Grading: Simulates real platform assessments under realistic time limits, combining deterministic rubric checks with AI-assisted grading to verify readiness",
-        "Curated Opportunity & Referral Pipeline connects exam-verified candidates directly to vetted remote AI evaluation roles and referral pathways for hiring."
-      ],
-      "biggestChallenge": "The biggest product challenge is evolving our referral system from simple outbound links into formal B2B partnerships with AI data platforms. Graduates still take each platform's own qualification exam, so the hurdle is negotiating agreements that flag RaterReady completers for guaranteed human review rather than automated filtering, while unlocking institutional referral payouts to sustainably fund operations and keep the platform free.",
-      "futurePlans": "With another month, I would expand our Technical Skill preview into a full Technical Skill 1–6 curriculum that mirrors our generalist track with interactive lessons, calibration labs, and timed exams. To support hands-on verification, I would also build an isolated code sandbox where learners can test AI-generated Python and SQL outputs against hidden unit tests.",
-      "techStack": [
-        "React",
-        "TypeScript",
-        "Next.js",
-        "Node.js",
-        "PostgreSQL",
-        "OpenAI API",
-        "Tailwind CSS",
-        "Neon",
-        "Vercel",
-        "Gemini API",
-        "Prisma",
-        "Auth.js"
-      ],
-      "aiUsage": [
-        "Planning",
-        "UI Design",
-        "Architecture",
-        "Code Generation",
-        "Debugging",
-        "Documentation",
-        "Learning Concepts",
-        "Testing",
-        "Refactoring"
-      ],
-      "liveUrl": "https://rater-ready.vercel.app/",
-      "repositoryUrl": "https://github.com/Mic-Sp/RaterReady",
-      "requiresLogin": true,
-      "demoCredentials": {
-        "username": "demo-marcus",
-        "password": "marcuspass"
-      },
-      "screenshots": {
-        "desktop": "https://raw.githubusercontent.com/Mic-Sp/RaterReady/main/samples/landing_page_large.png",
-        "mobile": "/presenters/michael-sprague/mobile.webp"
-      },
-      "videoUrl": "https://youtu.be/_tFzKZRtgLE"
-    },
-    "links": {
-      "github": "https://github.com/Mic-Sp/",
-      "linkedin": "https://www.linkedin.com/in/michael-sprague-it/",
-      "portfolio": "https://michaelsprague.dev/"
-    },
-    "publishing": {
-      "approved": true,
-      "displayOrder": 0,
-      "permissions": []
-    }
-  },
-  {
     "id": "hernan-carvente-martinez",
     "slug": "hernan-carvente-martinez",
     "name": "Hernan Carvente-Martinez",
@@ -209,14 +73,14 @@
       "name": "Traverse - Housing Plan Services",
       "tagline": "Traverse helps people leaving prison or jail in NYC and Westchester stop guessing and start applying: in minutes, they know which housing programs are worth their time today, what to bring, and what opens up next, without giving up their privacy.",
       "category": "Housing",
-      "targetAudience": "This product is designed to help people leaving incarceration who need housing in NYC and Westchester, in English and Spanish, and the housing counselors who support them. They can review a shared plan, confirm what is right and what isn't.",
-      "problem": "In 2024, 45% of people released from New York State prisons had no home to go to. Housing help exists, but it is scattered across agencies, programs and landlords, each with its own rules. Unable to see what they qualify for, people apply blindly, get rejected and give up, and many never learn the rights that can protect them on their journey. Traverse solves this navigation problem. About 12 private questions become a personal plan for NYC or Westchester county: which programs to pursue now, which open later and when, what documents to bring, what a landlord may legally consider, and who can help. Counselors benefit too: with the user's permission, they can review the same plan and flag mistakes. Traverse can't create more housing, but it can help people reach the help that already exists.",
+      "targetAudience": "This product is designed to help people leaving incarceration who need housing in NYC and Westchester, in English and Spanish, and the housing counselors who support them. They can review a shared plan, confirm what is right and what isn’t.",
+      "problem": "In 2024, 45% of people released from New York State prisons had no home to go to. Housing help exists, but it is scattered across agencies, programs and landlords, each with its own rules. Unable to see what they qualify for, people apply blindly, get rejected and give up, and many never learn the rights that can protect them on their journey. Traverse solves this navigation problem. About 12 private questions become a personal plan for NYC or Westchester county: which programs to pursue now, which open later and when, what documents to bring, what a landlord may legally consider, and who can help. Counselors benefit too: with the user’s permission, they can review the same plan and flag mistakes. Traverse can’t create more housing, but it can help people reach the help that already exists.",
       "keyFeatures": [
         "A plan, not a directory. About 12 questions sort housing programs into what you can pursue now, not yet, or not at all. Each result gives the reason, the next step, its source and the date it was last reviewed.",
         "Private by design. The plan is worked out on your own phone, and your answers stay there unless you choose to share them. No account is needed, and Exit erases everything on the device.",
-        "A counselor in the loop, on your terms. Share a copy of your plan with a verified counselor, who can confirm what's right and flag what isn't. You see each time they open it, and you can stop sharing at any time."
+        "A counselor in the loop, on your terms. Share a copy of your plan with a verified counselor, who can confirm what’s right and flag what isn’t. You see each time they open it, and you can stop sharing at any time."
       ],
-      "biggestChallenge": "Being useful without collecting sensitive data. A housing plan depends on a person's record, income and household, details that could hurt them if exposed. So the rules engine runs entirely on their phone. The hard part came when counselors needed to see a plan: I had to add accounts and sharing without breaking that promise. Now answers and results leave the phone only in a copy the person chooses to send and can revoke anytime, and automated tests check that they don't leak any other way.",
+      "biggestChallenge": "Being useful without collecting sensitive data. A housing plan depends on a person’s record, income and household, details that could hurt them if exposed. So the rules engine runs entirely on their phone. The hard part came when counselors needed to see a plan: I had to add accounts and sharing without breaking that promise. Now answers and results leave the phone only in a copy the person chooses to send and can revoke anytime, and automated tests check that they don’t leak any other way.",
       "futurePlans": "I would get Traverse ready for its first real users: a 25-person Bronx pilot with a reentry partner. First, trust: a fair-housing attorney reviews the rights and eligibility content, a bilingual reviewer checks the Spanish, and people with lived experience test the app. Then build the pilot tools already planned: enrollment with clear consent, monthly housing check-ins, and anonymous results that show whether people actually find and keep a home.",
       "techStack": [
         "TypeScript",
@@ -236,7 +100,9 @@
         "Code Generation",
         "Debugging",
         "Documentation",
-        "Testing"
+        "Learning Concepts",
+        "Testing",
+        "Refactoring"
       ],
       "liveUrl": "https://traversehousingplan.com/",
       "repositoryUrl": "https://github.com/ChristianToro/capstone_housing",
@@ -251,6 +117,71 @@
       "github": "https://github.com/ChristianToro",
       "linkedin": "https://www.linkedin.com/in/chris-toro-nyc/",
       "portfolio": "https://christiantoro.dev/"
+    },
+    "publishing": {
+      "approved": true,
+      "displayOrder": 0,
+      "permissions": []
+    }
+  },
+  {
+    "id": "brandon-arrington",
+    "slug": "brandon-arrington",
+    "name": "Brandon Arrington",
+    "bio": "My name is Brandon Arrignton, and I am an aspiring software engineer with a passion for technology, artificial intelligence, and solving real-world problems. Through Next Chapter, I have developed my technical skills while discovering how technology can create meaningful opportunities and positive social change. I enjoy building innovative, accessible solutions that empower people, break down barriers, and make a difference in their lives.",
+    "headshot": "/presenters/brandon-arrington/headshot.webp",
+    "proudestAccomplishment": "I am most proud of building a working, human-centered prototype that connects Myra’s live avatar and voice with a legal-information interface. The English and Spanish interactions and genuine guided tour make the accessibility goal tangible, while keeping fictional data and legal limitations clear.",
+    "lessonLearned": "AI can accelerate development, but it cannot replace verification. Clear requirements, small checkpoints, independent testing and review helped me catch errors, protect working features, and keep demonstrated behavior separate from future plans.",
+    "project": {
+      "name": "Project Second Chance",
+      "tagline": "Project Second Chance makes the law easier to understand through Myra, an adaptive AI assistant designed to meet people where they are, simplify complex legal information, automate time-consuming tasks, and provide personalized support regardless of their financial circumstances.",
+      "category": "Legal Help",
+      "targetAudience": "People navigating legal challenges, particularly those who cannot afford legal representation, struggle to understand legal terminology, or need personalized support to understand their rights, explore their options, and make informed decisions.",
+      "problem": "The legal system can be overwhelming, expensive, and difficult to navigate, especially for people who cannot afford legal representation or struggle to understand complex legal terminology. Many individuals are unaware of their rights, available resources, and the steps they can take to protect themselves, which can affect their employment, housing, and future opportunities. Project Second Chance addresses these barriers through Myra, an adaptive AI assistant designed to simplify legal information, automate document analysis, and provide personalized support based on each individual's needs and level of understanding. The goal is to make legal information more accessible and help people make informed decisions with greater confidence, regardless of their financial circumstances.",
+      "keyFeatures": [
+        "Myra is an interactive AI assistant designed to adapt to each user's level of understanding, explain legal concepts in plain language, and provide personalized support through text and voice.",
+        "Guided document assistance walks users through a sample employment notice, breaks the review into manageable steps, and helps them check information rather than relying on an automatic legal conclusion. The capstone uses fictional demonstration documents.",
+        "Guided next steps: Myra explains the action-plan interface and points users toward legal resources and qualified help. Users review information and decide what to do; the demonstration does not show a personalized court-document plan or automatic sending or filing."
+      ],
+      "biggestChallenge": "The biggest challenge has been building an AI assistant that is conversational, adaptable, and trustworthy while handling sensitive legal information. This requires balancing accurate legal information, automated document analysis, personalized interactions, data privacy, and real-time responsiveness while minimizing AI hallucinations and ensuring Myra recognizes her limitations rather than providing misleading legal guidance.",
+      "futurePlans": "I would expand Myra's conversational abilities, multilingual support, and intelligent automation to create a more personalized and accessible experience. I would also broaden her legal knowledge, strengthen document analysis, introduce proactive deadline reminders, and build connections to affordable legal resources. My ultimate goal is to develop Myra into a reliable, accessible legal companion that supports people throughout their legal journey.",
+      "techStack": [
+        "React",
+        "TypeScript",
+        "JavaScript",
+        "Node.js",
+        "Express",
+        "Vite",
+        "SQLite",
+        "Anam (Myra’s live avatar and voice)",
+        "Vitest",
+        "Playwright",
+        "Git/GitHub"
+      ],
+      "aiUsage": [
+        "Planning",
+        "UI Design",
+        "Architecture",
+        "Code Generation",
+        "Debugging",
+        "Documentation",
+        "Learning Concepts",
+        "Testing",
+        "Refactoring"
+      ],
+      "liveUrl": "https://github.com/barrin5514-ship-it/Project-Second-Chance.git",
+      "repositoryUrl": "https://github.com/barrin5514-ship-it/Project-Second-Chance.git",
+      "requiresLogin": true,
+      "screenshots": {
+        "desktop": "/presenters/brandon-arrington/desktop.webp",
+        "mobile": "/presenters/brandon-arrington/mobile.webp"
+      },
+      "videoUrl": "https://youtu.be/jnR4yZcfNzc"
+    },
+    "links": {
+      "github": "https://github.com/barrin5514-ship-it",
+      "linkedin": "https://www.linkedin.com/in/brandon-arrington-bb5247160",
+      "portfolio": "https://BrandonArrington.dev"
     },
     "publishing": {
       "approved": true,
@@ -311,6 +242,285 @@
       "github": "https://github.com/MikailaBrownTech",
       "linkedin": "https://www.linkedin.com/in/mikailabrown/",
       "portfolio": "https://www.mikailabrown.dev/"
+    },
+    "publishing": {
+      "approved": true,
+      "displayOrder": 0,
+      "permissions": []
+    }
+  },
+  {
+    "id": "michael-mcgrain",
+    "slug": "michael-mcgrain",
+    "name": "Michael McGrain",
+    "bio": "I’m Michael McGrain, a full-stack software engineer and coding instructor with a background in systems, security  and networking. I enjoy building tools that make complicated systems easier to use and teaching people how to build their own. My latest project, Ava First 72, is a voice assistant prototype that helps people navigating reentry find local resources and figure out their next step.",
+    "headshot": "/presenters/michael-mcgrain/headshot.webp",
+    "proudestAccomplishment": "My proudest accomplishment is transforming my lived experience into a technology solution that has the potential to change other people's lives. Technically, I'm proud of integrating real-time conversational AI, intelligent resource matching, and multiple data sources into a single, accessible platform.\n\nBut beyond the engineering, what matters most is that AVA has a purpose. I've taken challenges that I personally experienced and used the skills I've developed as a software engineer to build something that could help others overcome those same barriers.\n\nThis is more than a capstone project to me. It's the foundation of something I intend to continue building, expanding, and bringing into communities where it can make a meaningful difference.",
+    "lessonLearned": "The most important lesson I learned is that building an AI-powered application is not just about making AI intelligent, but making it trustworthy. When people depend on your technology for essential resources, accuracy, verification, and accountability are critical. AI is incredibly powerful, but responsible engineering requires reliable data, intentional safeguards, thorough testing, and continuous feedback. A technically impressive solution means very little if it fails the people it was designed to help.",
+    "project": {
+      "name": "AVA Connect",
+      "tagline": "AVA transforms the search for help into a connection to hope, using AI to guide people to essential resources, deliver personalized referrals, and follow up to ensure no one falls through the cracks.",
+      "category": "Community",
+      "targetAudience": "AVA serves individuals and families facing hardship, homelessness, incarceration reentry, addiction recovery, financial instability, or other life challenges who need a compassionate, accessible connection to essential community resources.",
+      "problem": "Thousands of people struggle to access essential services because community resources are fragmented, information is outdated, and existing helplines are often overwhelmed or unavailable. For someone leaving incarceration, experiencing homelessness, battling addiction, or facing financial hardship, the inability to find help at a critical moment can have devastating consequences. AVA bridges this gap through accessible, AI-powered conversations, personalized resource navigation, and direct referrals. Unlike traditional resource directories, AVA is designed to follow up with individuals to confirm whether they received the help they needed, improving resource accuracy and accountability. Our goal is not simply to provide information, but to turn requests for help into meaningful connections.",
+      "keyFeatures": [
+        "24/7 AI-Powered Resource Navigation: AVA uses natural voice and text conversations to understand each individual's unique circumstances and connect them with relevant community resources, providing personalized guidance without the barriers of navigating complex directories or waiting on hold.",
+        "Personalized Resource Matching and Direct Referrals: AVA identifies relevant services based on an individual's location, circumstances, eligibility, and immediate needs, then delivers actionable referrals directly via SMS, including contact information, addresses, and next steps.",
+        "Closed-Loop Referrals and Continuous Follow-Up: AVA follows up with individuals after referrals to confirm whether they received the help they needed, identify unresolved barriers, and offer alternative resources. This feedback improves resource accuracy, measures real-world outcomes, and helps prevent individuals from falling through the cracks."
+      ],
+      "biggestChallenge": "The biggest challenge is ensuring the accuracy and reliability of AI-generated referrals when people depend on them for essential needs. AVA must minimize hallucinations, navigate constantly changing resource availability, protect sensitive user information, and maintain natural, low-latency conversations. Building a trustworthy system requires grounding AI responses in reliable data, validating referrals, and incorporating real-world feedback through continuous follow-up.",
+      "futurePlans": "I would build a public-facing resource portal and mobile app where individuals can search resources, speak or text with AVA, and securely access their referral history. I would implement automated follow-ups to confirm successful referrals, develop integrations with service providers for real-time resource availability, and establish community partnerships to pilot AVA with real users and measure its impact.",
+      "techStack": [
+        "React",
+        "TypeScript",
+        "JavaScript",
+        "Node.js",
+        "Express",
+        "PostgreSQL",
+        "OpenAI API",
+        "OpenAI Realtime API",
+        "WebRTC",
+        "WebSockets",
+        "Vite",
+        "Prisma ORM",
+        "Zod",
+        "SQLite",
+        "Twilio",
+        "SIP",
+        "OpenTripPlanner",
+        "OpenStreetMap",
+        "Nominatim",
+        "GTFS-Realtime",
+        "Nginx",
+        "Linux",
+        "GitHub Actions (CI/CD)",
+        "Hostinger VPS"
+      ],
+      "aiUsage": [
+        "Planning",
+        "UI Design",
+        "Architecture",
+        "Code Generation",
+        "Debugging",
+        "Documentation",
+        "Testing"
+      ],
+      "liveUrl": "https://projects.nullcorp.dev/ava-first-72/",
+      "repositoryUrl": "https://github.com/mrmcgrain/ava-first-72",
+      "requiresLogin": true,
+      "demoCredentials": {
+        "username": "username nextChapter",
+        "password": "classOF2026!"
+      },
+      "screenshots": {
+        "desktop": "/presenters/michael-mcgrain/desktop.webp",
+        "mobile": "/presenters/michael-mcgrain/mobile.webp"
+      },
+      "videoUrl": "https://TBA.com"
+    },
+    "links": {
+      "github": "https://github.com/mrmcgrain",
+      "linkedin": "https://www.linkedin.com/in/michaelrmcgrain/",
+      "portfolio": "https://michaelmcgrain.com/"
+    },
+    "publishing": {
+      "approved": true,
+      "displayOrder": 0,
+      "permissions": []
+    }
+  },
+  {
+    "id": "jorge-alberto-bucio",
+    "slug": "jorge-alberto-bucio",
+    "name": "Jorge Alberto Bucio",
+    "bio": "I'm Jorge Bucio, a full-stack TypeScript engineer who spent 11 years in freight and fleet operations before training through The Last Mile and Columbia Business School's PAISE program. Operations taught me to build for real stakes, when schedules, money, and privacy are on the line. I enjoy interactive interfaces and practical builds, including a published VS Code extension, offline fleet tools with vision OCR, and budget-capped AI apps. What drives me is knowing how to put hard guardrails around AI, and when the right call is zero-storage, privacy-audited software with no AI at all.",
+    "headshot": "/presenters/jorge-alberto-bucio/headshot.webp",
+    "proudestAccomplishment": "Building something genuinely warm, calm, and well-crafted for people coming home after incarceration without trading away privacy, honesty, or accessibility. Reentry resources are usually cold PDFs or broken lists, while normal finance apps demand accounts and bank logins. I am proudest that Pocketstead feels tactile and thoughtful across desktop and mobile while running completely in the browser with zero accounts, zero tracking, exact integer-cent math that never misleads you about what is spendable today, printable sheets, and opt-in local encryption. Backing all of it with 3,600+ unit tests, nearly 3,000 Chromium and WebKit end-to-end tests, and full accessibility and security checks means it does not just look good for demo day, it actually holds up for the people it was built for.",
+    "lessonLearned": "Passing tests never replace clicking through the real app with your own eyes. Automated unit, security, and end-to-end checks kept my financial math and privacy rules rock solid, but they did not catch when the UI quietly drifted from my design prototype. Real quality took both: strict automated guardrails for the rules that cannot break, paired with side-by-side visual review and actually using every flow like a real person would.",
+    "project": {
+      "name": "PocketStead",
+      "tagline": "Pocketstead helps people coming home from incarceration make every dollar last, turning cash, release cards, and upcoming bills into a free, private, printable day-by-day plan that spots shortfalls early and shows what to do next, with no sign-up or tracking.",
+      "category": "Finance",
+      "targetAudience": "People returning home after incarceration managing tight cash, prepaid release cards, and early bills upon release, plus the family members, caseworkers, and reentry advocates helping them build a private, printable plan.",
+      "problem": "People coming home from incarceration walk into a financial tightrope with almost no margin for error: little cash on hand, prepaid release cards with hidden fees, bills due before a first paycheck clears, and old debt or credit issues waiting behind them.\n\nStandard budgeting apps fail in this moment. They demand accounts, bank logins, and cloud storage that are unsafe on a shared library or reentry-center computer, and they lump pending pay or locked balances into numbers you cannot actually spend today.\n\nWithout a private, plain-language way to see what is truly usable right now, spot the first day money may run short, and take clear steps on release cards, food help, and bill calls, a single fee or late check can wipe out someone's financial health.",
+      "keyFeatures": [
+        "Day-by-Day Spending Plan & Shortfall Detection: Keeps cash, release cards, and bank balances separate so only money actually usable today is counted, maps daily costs and upcoming bills across a calendar or list, compares balances with and without expected pay, and lets you test \"What if I buy it?\" or late-payday scenarios without changing your plan.",
+        "First-Week Action Guides & Built-In Helper (Wren): Step-by-step guides for release-card fees and cash-out options, local food help and benefits, credit card hardship call scripts, and reading a credit report or handling identity theft, paired with Wren, an on-device Q&A helper that answers plain-language questions and highlights the exact control to use next.",
+        "Zero-Account Privacy, Printable Plans & Safe Return: Runs completely in the browser with no accounts, bank logins, or tracking so nothing entered ever leaves the device. Prints any plan into a clean sheet to take offline, supports paper word or QR return codes, and offers optional encrypted saving on a personal device while keeping shared computers clean."
+      ],
+      "biggestChallenge": "Building a trustworthy money planner with zero backend, accounts, or network calls. Most apps rely on cloud accounts and default unknown amounts to zero, which misleads people living dollar to dollar. I built integer-cent math that keeps cash, release cards, bank funds, and expected pay separate under a strict Content Security Policy, then solved safe plan return across shared and personal devices with printable sheets, QR/word codes, and opt-in local encryption.",
+      "futurePlans": "First, I would add full support for more languages across every screen, printable sheet, call script, and Wren answer at the same plain reading level. Second, I would expand the verified ZIP-to-county food and benefits directory beyond California to more states. Third, I would add offline caching so the guide opens without cell service after one visit, and run usability tests with returning citizens and reentry caseworkers on older phones and library printers.",
+      "techStack": [
+        "React",
+        "TypeScript",
+        "JavaScript",
+        "PostgreSQL",
+        "Tailwind CSS",
+        "Docker",
+        "Vercel",
+        "Vite+",
+        "Playwright",
+        "GSAP",
+        "Web Crypto API"
+      ],
+      "aiUsage": [
+        "Planning",
+        "UI Design",
+        "Architecture",
+        "Code Generation",
+        "Debugging",
+        "Documentation",
+        "Learning Concepts",
+        "Testing"
+      ],
+      "liveUrl": "https://first-week-home.vercel.app",
+      "repositoryUrl": "https://github.com/ZynzTehr/NC-Capstone",
+      "requiresLogin": false,
+      "screenshots": {
+        "desktop": "/presenters/jorge-alberto-bucio/desktop.webp",
+        "mobile": "/presenters/jorge-alberto-bucio/mobile.webp"
+      },
+      "videoUrl": "https://youtu.be/YkUe_kOpYJk"
+    },
+    "links": {
+      "github": "https://github.com/ZynzTehr",
+      "linkedin": "https://www.linkedin.com/in/jorge-alberto-bucio/",
+      "portfolio": "https://jorgebucio.com/"
+    },
+    "publishing": {
+      "approved": true,
+      "displayOrder": 0,
+      "permissions": []
+    }
+  },
+  {
+    "id": "amber-goding",
+    "slug": "amber-goding",
+    "name": "Amber Goding",
+    "bio": "I'm Amber Goding, a full-stack developer and AI-augmented builder with a bachelor's degree in Communication and dual minors in Business Administration and Business Management. I'm passionate about combining technology, creativity, and strategic thinking to solve real-world problems, streamline processes, and create meaningful solutions that positively impact others. Outside of technology, I enjoy strategic couponing and tutoring, both of which reflect my analytical mindset, resourcefulness, patience, and enthusiasm for continuous learning.",
+    "headshot": "/presenters/amber-goding/headshot.webp",
+    "proudestAccomplishment": "I am most proud of transforming a complex, real-world social problem into a purposeful technological solution with the potential to positively impact individuals navigating reentry. SteadRoute represents the culmination of my technical education, AI engineering skills, creativity, and problem-solving abilities. Beyond building an application, I am proud of my ability to approach development from both a technical and human-centered perspective, prioritizing accessibility, usability, data integrity, and the unique needs of an often underserved population.",
+    "lessonLearned": "One of the most valuable lessons I learned is that successful application development requires more than technical functionality; it requires a deep understanding of the problem and the people experiencing it. AI can significantly accelerate development, but its effectiveness depends on thoughtful planning, clear instructions, continuous verification, and intentional human oversight. Building a meaningful solution requires knowing not only how to implement a feature, but also why it matters.",
+    "project": {
+      "name": "SteadRoute",
+      "tagline": "SteadRoute empowers individuals preparing for reentry to discover transitional housing that aligns with their unique needs, goals, and circumstances, reducing barriers to housing stability and supporting successful community reintegration.",
+      "category": "Housing",
+      "targetAudience": "Individuals preparing for release from incarceration, formerly incarcerated individuals seeking transitional housing, and reentry professionals who assist with housing placement and successful community reintegration.",
+      "problem": "Individuals preparing for release from incarceration often struggle to find transitional housing that accommodates their specific needs and circumstances. Housing information is frequently fragmented, outdated, inconsistent, or inaccessible to individuals within correctional facilities. Critical details, such as eligibility requirements, program costs, treatment services, employment expectations, restrictions, and savings requirements, can be difficult to locate and compare. SteadRoute addresses these barriers by centralizing transitional housing information and supporting informed decision-making, helping individuals establish a stronger foundation for housing stability, independence, and successful reentry.",
+      "keyFeatures": [
+        "Centralized Transitional Housing Discovery — A dedicated platform that brings transitional housing opportunities and essential program information together in one accessible location, reducing the need to navigate multiple disconnected resources.",
+        "Personalized Search and Filtering — Enables individuals to identify and compare housing opportunities based on their unique circumstances, eligibility, personal needs, preferences, and reentry goals.",
+        "AI-Powered Resource Extraction and Human Verification — Uses AI to transform unstructured housing program information into standardized, structured listings while incorporating human review to promote accuracy, consistency, and reliability."
+      ],
+      "biggestChallenge": "One of the biggest challenges was addressing the lack of standardized transitional housing information. Housing providers present information differently and frequently omit critical details. Designing a system that can extract, organize, and present this information consistently while preventing AI from inventing missing information requires balancing automation, data integrity, usability, and human oversight.",
+      "futurePlans": "I would expand SteadRoute's housing database, develop a provider portal for organizations to manage listings and update availability, and further develop a correctional facility tablet interface. I would also prioritize usability testing with individuals preparing for reentry, returning citizens, housing providers, and reentry professionals to ensure the platform addresses their real-world needs.",
+      "techStack": [
+        "JavaScript",
+        "Node.js",
+        "Express",
+        "PostgreSQL",
+        "Neon",
+        "Railway",
+        "Prisma 7",
+        "Helmet",
+        "OTPAuth",
+        "Playwright",
+        "PGlite"
+      ],
+      "aiUsage": [
+        "Planning",
+        "UI Design",
+        "Architecture",
+        "Code Generation",
+        "Debugging",
+        "Documentation",
+        "Learning Concepts",
+        "Testing",
+        "Refactoring"
+      ],
+      "liveUrl": "https://steadroute-production.up.railway.app/",
+      "repositoryUrl": "https://github.com/amber-goding/SteadRoute",
+      "requiresLogin": false,
+      "screenshots": {
+        "desktop": "/presenters/amber-goding/desktop.webp",
+        "mobile": "/presenters/amber-goding/mobile.webp"
+      },
+      "videoUrl": "https://ambergoding.com/"
+    },
+    "links": {
+      "github": "https://github.com/amber-goding",
+      "linkedin": "https://www.linkedin.com/in/amber-goding/",
+      "portfolio": "https://ambergoding.com/"
+    },
+    "publishing": {
+      "approved": true,
+      "displayOrder": 0,
+      "permissions": []
+    }
+  },
+  {
+    "id": "michael-sprague",
+    "slug": "michael-sprague",
+    "name": "Michael Sprague",
+    "bio": "I’m Michael Sprague, a full-stack developer and AI technical specialist building secure, practical tools for AI workflows and the modern web. Drawing on a business background, hands-on AI model evaluation, cybersecurity labs, and an interest in hybrid quantum-classical modeling, I enjoy bridging human judgment with reliable software systems. Whether building full-stack apps like RaterReady or writing backend tools in Python, I focus on solving complex problems with resilient architecture.",
+    "headshot": "/presenters/michael-sprague/headshot.webp",
+    "proudestAccomplishment": "I am most proud of translating complex RLHF evaluation standards into a structured, self-paced learning product from scratch. Drawing on my hands-on experience evaluating AI models, I architected a clear progression from diagnostic placement and split-screen calibration labs to timed qualification exams. Seeing domain knowledge turn into a cohesive Next.js and PostgreSQL application that helps credentialed learners break into remote AI work is the highlight of the build.",
+    "lessonLearned": "Upfront planning is essential so you do not have to rework connected areas of the application later. When curriculum modules, exam states, and grading logic depend on the same data models, rushing into code creates costly ripple effects. Defining clear schemas and user flows early kept development moving smoothly.",
+    "project": {
+      "name": "RaterReady",
+      "tagline": "RaterReady is a free, self-paced training and qualification platform that prepares justice-impacted talent for remote AI evaluation and RLHF careers.",
+      "category": "Employment",
+      "targetAudience": "Justice-impacted graduates of prison college or coding programs who hold strong degrees and certificates, but need practical, verifiable AI evaluation experience and a fast path to remote income.",
+      "problem": "Formerly incarcerated job seekers with technical training or college degrees are caught between standard entry-level reentry jobs (where they are deemed overqualified) and skill-aligned professional roles (where conventional hiring filters and credential gaps block entry). This lack of visible, competency-based pathways forces skilled talent into severe underemployment and stalls economic reintegration.",
+      "keyFeatures": [
+        "Split-Screen RLHF Calibration Labs: Mirrors production annotation tools by pairing side-by-side model comparisons with untimed practice and instant, rubric-backed feedback on every rating.",
+        "Timed Qualification Exams & Hybrid Grading: Simulates real platform assessments under realistic time limits, combining deterministic rubric checks with AI-assisted grading to verify readiness",
+        "Curated Opportunity & Referral Pipeline connects exam-verified candidates directly to vetted remote AI evaluation roles and referral pathways for hiring."
+      ],
+      "biggestChallenge": "The biggest product challenge is evolving our referral system from simple outbound links into formal B2B partnerships with AI data platforms. Graduates still take each platform's own qualification exam, so the hurdle is negotiating agreements that flag RaterReady completers for guaranteed human review rather than automated filtering, while unlocking institutional referral payouts to sustainably fund operations and keep the platform free.",
+      "futurePlans": "With another month, I would expand our Technical Skill preview into a full Technical Skill 1–6 curriculum that mirrors our generalist track with interactive lessons, calibration labs, and timed exams. To support hands-on verification, I would also build an isolated code sandbox where learners can test AI-generated Python and SQL outputs against hidden unit tests.",
+      "techStack": [
+        "React",
+        "TypeScript",
+        "Next.js",
+        "Node.js",
+        "PostgreSQL",
+        "OpenAI API",
+        "Tailwind CSS",
+        "Neon",
+        "Vercel",
+        "Gemini API",
+        "Prisma",
+        "Auth.js"
+      ],
+      "aiUsage": [
+        "Planning",
+        "UI Design",
+        "Architecture",
+        "Code Generation",
+        "Debugging",
+        "Documentation",
+        "Learning Concepts",
+        "Testing",
+        "Refactoring"
+      ],
+      "liveUrl": "https://rater-ready.vercel.app/",
+      "repositoryUrl": "https://github.com/Mic-Sp/RaterReady",
+      "requiresLogin": true,
+      "demoCredentials": {
+        "username": "demo-marcus",
+        "password": "marcuspass"
+      },
+      "screenshots": {
+        "desktop": "https://raw.githubusercontent.com/Mic-Sp/RaterReady/main/samples/landing_page_large.png",
+        "mobile": "/presenters/michael-sprague/mobile.webp"
+      },
+      "videoUrl": "https://youtu.be/_tFzKZRtgLE"
+    },
+    "links": {
+      "github": "https://github.com/Mic-Sp/",
+      "linkedin": "https://www.linkedin.com/in/michael-sprague-it/",
+      "portfolio": "https://michaelsprague.dev/"
     },
     "publishing": {
       "approved": true,
@@ -454,200 +664,6 @@
     }
   },
   {
-    "id": "brandon-arrington",
-    "slug": "brandon-arrington",
-    "name": "Brandon Arrington",
-    "bio": "My name is Brandon Arrignton, and I am an aspiring software engineer with a passion for technology, artificial intelligence, and solving real-world problems. Through Next Chapter, I have developed my technical skills while discovering how technology can create meaningful opportunities and positive social change. I enjoy building innovative, accessible solutions that empower people, break down barriers, and make a difference in their lives.",
-    "headshot": "/presenters/brandon-arrington/headshot.webp",
-    "proudestAccomplishment": "I am most proud of building a working, human-centered prototype that connects Myra’s live avatar and voice with a legal-information interface. The English and Spanish interactions and genuine guided tour make the accessibility goal tangible, while keeping fictional data and legal limitations clear.",
-    "lessonLearned": "AI can accelerate development, but it cannot replace verification. Clear requirements, small checkpoints, independent testing and review helped me catch errors, protect working features, and keep demonstrated behavior separate from future plans.",
-    "project": {
-      "name": "Project Second Chance",
-      "tagline": "Project Second Chance makes the law easier to understand through Myra, an adaptive AI assistant designed to meet people where they are, simplify complex legal information, automate time-consuming tasks, and provide personalized support regardless of their financial circumstances.",
-      "category": "Legal Help",
-      "targetAudience": "People navigating legal challenges, particularly those who cannot afford legal representation, struggle to understand legal terminology, or need personalized support to understand their rights, explore their options, and make informed decisions.",
-      "problem": "The legal system can be overwhelming, expensive, and difficult to navigate, especially for people who cannot afford legal representation or struggle to understand complex legal terminology. Many individuals are unaware of their rights, available resources, and the steps they can take to protect themselves, which can affect their employment, housing, and future opportunities. Project Second Chance addresses these barriers through Myra, an adaptive AI assistant designed to simplify legal information, automate document analysis, and provide personalized support based on each individual's needs and level of understanding. The goal is to make legal information more accessible and help people make informed decisions with greater confidence, regardless of their financial circumstances.",
-      "keyFeatures": [
-        "Myra is an interactive AI assistant designed to adapt to each user's level of understanding, explain legal concepts in plain language, and provide personalized support through text and voice.",
-        "Guided document assistance walks users through a sample employment notice, breaks the review into manageable steps, and helps them check information rather than relying on an automatic legal conclusion. The capstone uses fictional demonstration documents.",
-        "Guided next steps: Myra explains the action-plan interface and points users toward legal resources and qualified help. Users review information and decide what to do; the demonstration does not show a personalized court-document plan or automatic sending or filing."
-      ],
-      "biggestChallenge": "The biggest challenge has been building an AI assistant that is conversational, adaptable, and trustworthy while handling sensitive legal information. This requires balancing accurate legal information, automated document analysis, personalized interactions, data privacy, and real-time responsiveness while minimizing AI hallucinations and ensuring Myra recognizes her limitations rather than providing misleading legal guidance.",
-      "futurePlans": "I would expand Myra's conversational abilities, multilingual support, and intelligent automation to create a more personalized and accessible experience. I would also broaden her legal knowledge, strengthen document analysis, introduce proactive deadline reminders, and build connections to affordable legal resources. My ultimate goal is to develop Myra into a reliable, accessible legal companion that supports people throughout their legal journey.",
-      "techStack": [
-        "React",
-        "TypeScript",
-        "JavaScript",
-        "Node.js",
-        "Express",
-        "Vite",
-        "SQLite",
-        "Anam (Myra’s live avatar and voice)",
-        "Vitest",
-        "Playwright",
-        "Git/GitHub"
-      ],
-      "aiUsage": [
-        "Planning",
-        "UI Design",
-        "Architecture",
-        "Code Generation",
-        "Debugging",
-        "Documentation",
-        "Learning Concepts",
-        "Testing",
-        "Refactoring"
-      ],
-      "liveUrl": "https://github.com/barrin5514-ship-it/Project-Second-Chance.git",
-      "repositoryUrl": "https://github.com/barrin5514-ship-it/Project-Second-Chance.git",
-      "requiresLogin": true,
-      "screenshots": {
-        "desktop": "/presenters/brandon-arrington/desktop.webp",
-        "mobile": "/presenters/brandon-arrington/mobile.webp"
-      },
-      "videoUrl": "https://youtu.be/jnR4yZcfNzc"
-    },
-    "links": {
-      "github": "https://github.com/barrin5514-ship-it",
-      "linkedin": "https://www.linkedin.com/in/brandon-arrington-bb5247160",
-      "portfolio": "https://BrandonArrington.dev"
-    },
-    "publishing": {
-      "approved": true,
-      "displayOrder": 0,
-      "permissions": []
-    }
-  },
-  {
-    "id": "amber-goding",
-    "slug": "amber-goding",
-    "name": "Amber Goding",
-    "bio": "I'm Amber Goding, a full-stack developer and AI-augmented builder with a bachelor's degree in Communication and dual minors in Business Administration and Business Management. I'm passionate about combining technology, creativity, and strategic thinking to solve real-world problems, streamline processes, and create meaningful solutions that positively impact others. Outside of technology, I enjoy strategic couponing and tutoring, both of which reflect my analytical mindset, resourcefulness, patience, and enthusiasm for continuous learning.",
-    "headshot": "/presenters/amber-goding/headshot.webp",
-    "proudestAccomplishment": "I am most proud of transforming a complex, real-world social problem into a purposeful technological solution with the potential to positively impact individuals navigating reentry. SteadRoute represents the culmination of my technical education, AI engineering skills, creativity, and problem-solving abilities. Beyond building an application, I am proud of my ability to approach development from both a technical and human-centered perspective, prioritizing accessibility, usability, data integrity, and the unique needs of an often underserved population.",
-    "lessonLearned": "One of the most valuable lessons I learned is that successful application development requires more than technical functionality; it requires a deep understanding of the problem and the people experiencing it. AI can significantly accelerate development, but its effectiveness depends on thoughtful planning, clear instructions, continuous verification, and intentional human oversight. Building a meaningful solution requires knowing not only how to implement a feature, but also why it matters.",
-    "project": {
-      "name": "SteadRoute",
-      "tagline": "SteadRoute empowers individuals preparing for reentry to discover transitional housing that aligns with their unique needs, goals, and circumstances, reducing barriers to housing stability and supporting successful community reintegration.",
-      "category": "Housing",
-      "targetAudience": "Individuals preparing for release from incarceration, formerly incarcerated individuals seeking transitional housing, and reentry professionals who assist with housing placement and successful community reintegration.",
-      "problem": "Individuals preparing for release from incarceration often struggle to find transitional housing that accommodates their specific needs and circumstances. Housing information is frequently fragmented, outdated, inconsistent, or inaccessible to individuals within correctional facilities. Critical details, such as eligibility requirements, program costs, treatment services, employment expectations, restrictions, and savings requirements, can be difficult to locate and compare. SteadRoute addresses these barriers by centralizing transitional housing information and supporting informed decision-making, helping individuals establish a stronger foundation for housing stability, independence, and successful reentry.",
-      "keyFeatures": [
-        "Centralized Transitional Housing Discovery — A dedicated platform that brings transitional housing opportunities and essential program information together in one accessible location, reducing the need to navigate multiple disconnected resources.",
-        "Personalized Search and Filtering — Enables individuals to identify and compare housing opportunities based on their unique circumstances, eligibility, personal needs, preferences, and reentry goals.",
-        "AI-Powered Resource Extraction and Human Verification — Uses AI to transform unstructured housing program information into standardized, structured listings while incorporating human review to promote accuracy, consistency, and reliability."
-      ],
-      "biggestChallenge": "One of the biggest challenges was addressing the lack of standardized transitional housing information. Housing providers present information differently and frequently omit critical details. Designing a system that can extract, organize, and present this information consistently while preventing AI from inventing missing information requires balancing automation, data integrity, usability, and human oversight.",
-      "futurePlans": "I would expand SteadRoute's housing database, develop a provider portal for organizations to manage listings and update availability, and further develop a correctional facility tablet interface. I would also prioritize usability testing with individuals preparing for reentry, returning citizens, housing providers, and reentry professionals to ensure the platform addresses their real-world needs.",
-      "techStack": [
-        "JavaScript",
-        "Node.js",
-        "Express",
-        "PostgreSQL",
-        "Neon",
-        "Railway",
-        "Prisma 7",
-        "Helmet",
-        "OTPAuth",
-        "Playwright",
-        "PGlite"
-      ],
-      "aiUsage": [
-        "Planning",
-        "UI Design",
-        "Architecture",
-        "Code Generation",
-        "Debugging",
-        "Documentation",
-        "Learning Concepts",
-        "Testing",
-        "Refactoring"
-      ],
-      "liveUrl": "https://steadroute-production.up.railway.app/",
-      "repositoryUrl": "https://github.com/amber-goding/SteadRoute",
-      "requiresLogin": false,
-      "screenshots": {
-        "desktop": "/presenters/amber-goding/desktop.webp",
-        "mobile": "/presenters/amber-goding/mobile.webp"
-      },
-      "videoUrl": "https://ambergoding.com/"
-    },
-    "links": {
-      "github": "https://github.com/amber-goding",
-      "linkedin": "https://www.linkedin.com/in/amber-goding/",
-      "portfolio": "https://ambergoding.com/"
-    },
-    "publishing": {
-      "approved": true,
-      "displayOrder": 0,
-      "permissions": []
-    }
-  },
-  {
-    "id": "jorge-alberto-bucio",
-    "slug": "jorge-alberto-bucio",
-    "name": "Jorge Alberto Bucio",
-    "bio": "I'm Jorge Bucio, a full-stack TypeScript engineer who spent 11 years in freight and fleet operations before training through The Last Mile and Columbia Business School's PAISE program. Operations taught me to build for real stakes, when schedules, money, and privacy are on the line. I enjoy interactive interfaces and practical builds, including a published VS Code extension, offline fleet tools with vision OCR, and budget-capped AI apps. What drives me is knowing how to put hard guardrails around AI, and when the right call is zero-storage, privacy-audited software with no AI at all.",
-    "headshot": "/presenters/jorge-alberto-bucio/headshot.webp",
-    "proudestAccomplishment": "Building something genuinely warm, calm, and well-crafted for people coming home after incarceration without trading away privacy, honesty, or accessibility. Reentry resources are usually cold PDFs or broken lists, while normal finance apps demand accounts and bank logins. I am proudest that Pocketstead feels tactile and thoughtful across desktop and mobile while running completely in the browser with zero accounts, zero tracking, exact integer-cent math that never misleads you about what is spendable today, printable sheets, and opt-in local encryption. Backing all of it with 3,600+ unit tests, nearly 3,000 Chromium and WebKit end-to-end tests, and full accessibility and security checks means it does not just look good for demo day, it actually holds up for the people it was built for.",
-    "lessonLearned": "Passing tests never replace clicking through the real app with your own eyes. Automated unit, security, and end-to-end checks kept my financial math and privacy rules rock solid, but they did not catch when the UI quietly drifted from my design prototype. Real quality took both: strict automated guardrails for the rules that cannot break, paired with side-by-side visual review and actually using every flow like a real person would.",
-    "project": {
-      "name": "PocketStead",
-      "tagline": "Pocketstead helps people coming home from incarceration make every dollar last, turning cash, release cards, and upcoming bills into a free, private, printable day-by-day plan that spots shortfalls early and shows what to do next, with no sign-up or tracking.",
-      "category": "Finance",
-      "targetAudience": "People returning home after incarceration managing tight cash, prepaid release cards, and early bills upon release, plus the family members, caseworkers, and reentry advocates helping them build a private, printable plan.",
-      "problem": "People coming home from incarceration walk into a financial tightrope with almost no margin for error: little cash on hand, prepaid release cards with hidden fees, bills due before a first paycheck clears, and old debt or credit issues waiting behind them.\n\nStandard budgeting apps fail in this moment. They demand accounts, bank logins, and cloud storage that are unsafe on a shared library or reentry-center computer, and they lump pending pay or locked balances into numbers you cannot actually spend today.\n\nWithout a private, plain-language way to see what is truly usable right now, spot the first day money may run short, and take clear steps on release cards, food help, and bill calls, a single fee or late check can wipe out someone's financial health.",
-      "keyFeatures": [
-        "Day-by-Day Spending Plan & Shortfall Detection: Keeps cash, release cards, and bank balances separate so only money actually usable today is counted, maps daily costs and upcoming bills across a calendar or list, compares balances with and without expected pay, and lets you test \"What if I buy it?\" or late-payday scenarios without changing your plan.",
-        "First-Week Action Guides & Built-In Helper (Wren): Step-by-step guides for release-card fees and cash-out options, local food help and benefits, credit card hardship call scripts, and reading a credit report or handling identity theft, paired with Wren, an on-device Q&A helper that answers plain-language questions and highlights the exact control to use next.",
-        "Zero-Account Privacy, Printable Plans & Safe Return: Runs completely in the browser with no accounts, bank logins, or tracking so nothing entered ever leaves the device. Prints any plan into a clean sheet to take offline, supports paper word or QR return codes, and offers optional encrypted saving on a personal device while keeping shared computers clean."
-      ],
-      "biggestChallenge": "Building a trustworthy money planner with zero backend, accounts, or network calls. Most apps rely on cloud accounts and default unknown amounts to zero, which misleads people living dollar to dollar. I built integer-cent math that keeps cash, release cards, bank funds, and expected pay separate under a strict Content Security Policy, then solved safe plan return across shared and personal devices with printable sheets, QR/word codes, and opt-in local encryption.",
-      "futurePlans": "First, I would add full support for more languages across every screen, printable sheet, call script, and Wren answer at the same plain reading level. Second, I would expand the verified ZIP-to-county food and benefits directory beyond California to more states. Third, I would add offline caching so the guide opens without cell service after one visit, and run usability tests with returning citizens and reentry caseworkers on older phones and library printers.",
-      "techStack": [
-        "React",
-        "TypeScript",
-        "JavaScript",
-        "PostgreSQL",
-        "Tailwind CSS",
-        "Docker",
-        "Vercel",
-        "Vite+",
-        "Playwright",
-        "GSAP",
-        "Web Crypto API"
-      ],
-      "aiUsage": [
-        "Planning",
-        "UI Design",
-        "Architecture",
-        "Code Generation",
-        "Debugging",
-        "Documentation",
-        "Learning Concepts",
-        "Testing"
-      ],
-      "liveUrl": "https://first-week-home.vercel.app",
-      "repositoryUrl": "https://github.com/ZynzTehr/NC-Capstone",
-      "requiresLogin": false,
-      "screenshots": {
-        "desktop": "/presenters/jorge-alberto-bucio/desktop.webp",
-        "mobile": "/presenters/jorge-alberto-bucio/mobile.webp"
-      },
-      "videoUrl": "https://youtu.be/YkUe_kOpYJk"
-    },
-    "links": {
-      "github": "https://github.com/ZynzTehr",
-      "linkedin": "https://www.linkedin.com/in/jorge-alberto-bucio/",
-      "portfolio": "https://jorgebucio.com/"
-    },
-    "publishing": {
-      "approved": true,
-      "displayOrder": 0,
-      "permissions": []
-    }
-  },
-  {
     "id": "stephen-christopher-johnson",
     "slug": "stephen-christopher-johnson",
     "name": "Stephen Christopher Johnson",
@@ -714,51 +730,39 @@
     }
   },
   {
-    "id": "michael-mcgrain",
-    "slug": "michael-mcgrain",
-    "name": "Michael McGrain",
-    "bio": "I’m Michael McGrain, a full-stack software engineer and coding instructor with a background in systems, security  and networking. I enjoy building tools that make complicated systems easier to use and teaching people how to build their own. My latest project, Ava First 72, is a voice assistant prototype that helps people navigating reentry find local resources and figure out their next step.",
-    "headshot": "/presenters/michael-mcgrain/headshot.webp",
-    "proudestAccomplishment": "My proudest accomplishment is transforming my lived experience into a technology solution that has the potential to change other people's lives. Technically, I'm proud of integrating real-time conversational AI, intelligent resource matching, and multiple data sources into a single, accessible platform.\n\nBut beyond the engineering, what matters most is that AVA has a purpose. I've taken challenges that I personally experienced and used the skills I've developed as a software engineer to build something that could help others overcome those same barriers.\n\nThis is more than a capstone project to me. It's the foundation of something I intend to continue building, expanding, and bringing into communities where it can make a meaningful difference.",
-    "lessonLearned": "The most important lesson I learned is that building an AI-powered application is not just about making AI intelligent, but making it trustworthy. When people depend on your technology for essential resources, accuracy, verification, and accountability are critical. AI is incredibly powerful, but responsible engineering requires reliable data, intentional safeguards, thorough testing, and continuous feedback. A technically impressive solution means very little if it fails the people it was designed to help.",
+    "id": "kendra-hartnett",
+    "slug": "kendra-hartnett",
+    "name": "Kendra Hartnett",
+    "bio": "I'm Kendra Hartnett, a full-stack developer, creative thinker, and AI-augmented builder who loves turning ideas into reality. My journey into technology hasn't been traditional; it started with choosing to give myself a second chance, stepping outside my comfort zone, and discovering what I'm capable of. I bring curiosity, creativity, and determination to everything I build, combining engineering and imagination to create meaningful solutions. I'm passionate about technology, AI, continuous learning, and pushing the boundaries of what's possible.",
+    "headshot": "/presenters/kendra-hartnett/headshot.webp",
+    "proudestAccomplishment": "My proudest accomplishment is taking Pondroot from an idea rooted in a real-world problem to a deployed, full-stack application with a clear mission and a foundation for future growth. I proved to myself that I could take on a complex project, learn what I didn't know, work through difficult technical challenges, and build something that has the potential to make a meaningful difference.",
+    "lessonLearned": "The biggest lesson I've learned is that building software isn't just about getting code to work. It's about making thoughtful decisions, testing assumptions, prioritizing security, recognizing limitations, and knowing when something isn't ready. AI can accelerate development, but accountability, critical thinking, and the responsibility for what you ship will always belong to the builder.",
     "project": {
-      "name": "AVA Connect",
-      "tagline": "AVA transforms the search for help into a connection to hope, using AI to guide people to essential resources, deliver personalized referrals, and follow up to ensure no one falls through the cracks.",
-      "category": "Community",
-      "targetAudience": "AVA serves individuals and families facing hardship, homelessness, incarceration reentry, addiction recovery, financial instability, or other life challenges who need a compassionate, accessible connection to essential community resources.",
-      "problem": "Thousands of people struggle to access essential services because community resources are fragmented, information is outdated, and existing helplines are often overwhelmed or unavailable. For someone leaving incarceration, experiencing homelessness, battling addiction, or facing financial hardship, the inability to find help at a critical moment can have devastating consequences. AVA bridges this gap through accessible, AI-powered conversations, personalized resource navigation, and direct referrals. Unlike traditional resource directories, AVA is designed to follow up with individuals to confirm whether they received the help they needed, improving resource accuracy and accountability. Our goal is not simply to provide information, but to turn requests for help into meaningful connections.",
+      "name": "Pondroot",
+      "tagline": "Pondroot uses AI to help people impacted by the justice system recognize their strengths and navigate online hiring with confidence, with a vision to become a trusted bridge between overlooked talent and real employment opportunities.",
+      "category": "Employment",
+      "targetAudience": "Pondroot is designed for people impacted by the justice system, especially those returning home after incarceration, who want to turn their experience into a résumé, navigate online hiring, and get a fair chance at a job.",
+      "problem": "People returning home after incarceration often face barriers before they get a chance to show what they can do. Online applications, gaps in work history, résumé expectations, and automated screening can make valuable skills and experience easy to overlook. Many job seekers lack clear guidance on how to describe their strengths, navigate online hiring, or find employers willing to give them a fair chance. Pondroot helps people recognize their skills, build a résumé that reflects their experience, and prepare to apply with confidence. Its next step is to build relationships with trusted employers and community partners who can connect that preparation to real job opportunities.",
       "keyFeatures": [
-        "24/7 AI-Powered Resource Navigation: AVA uses natural voice and text conversations to understand each individual's unique circumstances and connect them with relevant community resources, providing personalized guidance without the barriers of navigating complex directories or waiting on hold.",
-        "Personalized Resource Matching and Direct Referrals: AVA identifies relevant services based on an individual's location, circumstances, eligibility, and immediate needs, then delivers actionable referrals directly via SMS, including contact information, addresses, and next steps.",
-        "Closed-Loop Referrals and Continuous Follow-Up: AVA follows up with individuals after referrals to confirm whether they received the help they needed, identify unresolved barriers, and offer alternative resources. This feedback improves resource accuracy, measures real-world outcomes, and helps prevent individuals from falling through the cracks."
+        "AI-Assisted Employment Readiness — Helps candidates identify transferable skills, recognize their strengths, and prepare to communicate their professional value.",
+        "Résumé Building and Management — Gives candidates tools to create, edit, and manage professional résumés.",
+        "Rooted Network Foundation — Establishes the groundwork for verified employer partnerships, opportunity records, and trusted connections between candidates and employers."
       ],
-      "biggestChallenge": "The biggest challenge is ensuring the accuracy and reliability of AI-generated referrals when people depend on them for essential needs. AVA must minimize hallucinations, navigate constantly changing resource availability, protect sensitive user information, and maintain natural, low-latency conversations. Building a trustworthy system requires grounding AI responses in reliable data, validating referrals, and incorporating real-world feedback through continuous follow-up.",
-      "futurePlans": "I would build a public-facing resource portal and mobile app where individuals can search resources, speak or text with AVA, and securely access their referral history. I would implement automated follow-ups to confirm successful referrals, develop integrations with service providers for real-time resource availability, and establish community partnerships to pilot AVA with real users and measure its impact.",
+      "biggestChallenge": "My biggest technical challenge was grounding AI résumé suggestions in the user’s own experience. I built a workflow that links suggestions to the source details and requires user approval before exporting an AI-assisted résumé. I also implemented email verification and server-side access controls to protect saved work. Testing the full workflow taught me that release readiness depends on how those safeguards work together in production.",
+      "futurePlans": "With another month, I would focus on a small Rooted Network pilot with verified employers and community partners. I’d build on Pondroot’s preparation tools to help candidates find relevant openings and choose when to share their skills and résumé. I’d test that journey with real users, using their feedback to turn employment readiness into trusted connections and a fair chance at a job.",
       "techStack": [
         "React",
         "TypeScript",
         "JavaScript",
+        "Next.js",
         "Node.js",
-        "Express",
         "PostgreSQL",
-        "OpenAI API",
-        "OpenAI Realtime API",
-        "WebRTC",
-        "WebSockets",
-        "Vite",
-        "Prisma ORM",
-        "Zod",
-        "SQLite",
-        "Twilio",
-        "SIP",
-        "OpenTripPlanner",
-        "OpenStreetMap",
-        "Nominatim",
-        "GTFS-Realtime",
-        "Nginx",
-        "Linux",
-        "GitHub Actions (CI/CD)",
-        "Hostinger VPS"
+        "Anthropic API",
+        "Tailwind CSS",
+        "Neon",
+        "Vercel",
+        "Prisma",
+        "Zod"
       ],
       "aiUsage": [
         "Planning",
@@ -767,25 +771,23 @@
         "Code Generation",
         "Debugging",
         "Documentation",
-        "Testing"
+        "Learning Concepts",
+        "Testing",
+        "Refactoring"
       ],
-      "liveUrl": "https://projects.nullcorp.dev/ava-first-72/",
-      "repositoryUrl": "https://github.com/mrmcgrain/ava-first-72",
-      "requiresLogin": true,
-      "demoCredentials": {
-        "username": "username nextChapter",
-        "password": "classOF2026!"
-      },
+      "liveUrl": "https://pondroot.com/",
+      "repositoryUrl": "https://github.com/kendrahartnett/capstone-pondroot",
+      "requiresLogin": false,
       "screenshots": {
-        "desktop": "/presenters/michael-mcgrain/desktop.webp",
-        "mobile": "/presenters/michael-mcgrain/mobile.webp"
+        "desktop": "/presenters/kendra-hartnett/desktop.webp",
+        "mobile": "/presenters/kendra-hartnett/mobile.webp"
       },
-      "videoUrl": "https://TBA.com"
+      "videoUrl": "https://youtu.be/2DC-cSVl5xU"
     },
     "links": {
-      "github": "https://github.com/mrmcgrain",
-      "linkedin": "https://www.linkedin.com/in/michaelrmcgrain/",
-      "portfolio": "https://michaelmcgrain.com/"
+      "github": "https://github.com/kendrahartnett",
+      "linkedin": "https://www.linkedin.com/in/kendrahartnett/",
+      "portfolio": "https://kendrahartnett.com/"
     },
     "publishing": {
       "approved": true,
