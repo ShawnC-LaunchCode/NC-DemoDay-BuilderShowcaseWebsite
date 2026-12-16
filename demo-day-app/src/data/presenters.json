@@ -245,7 +245,7 @@
         "desktop": "/presenters/christian-toro/desktop.webp",
         "mobile": "/presenters/christian-toro/mobile.webp"
       },
-      "videoUrl": "https://drive.google.com/file/d/1OMTzIT93F5WMnVJGbiWj6vR9Nkl6qlp5/view?usp=drive_link"
+      "videoUrl": "https://drive.google.com/file/d/1wh6qINutRHQ5uctaXn-xv9GYzFKPA_CN/view?usp=drive_link"
     },
     "links": {
       "github": "https://github.com/ChristianToro",
@@ -652,7 +652,7 @@
     "slug": "stephen-christopher-johnson",
     "name": "Stephen Christopher Johnson",
     "bio": "I’m Stephen Johnson, a former tutor and a software developer training with Next Chapter. I built Virtual Caseworker, a prototype that helps people returning home from incarceration keep track of supervision requirements without putting their own goals on hold. I enjoy turning complicated processes into tools people can use, especially when the challenge is figuring out where AI can help and which decisions should stay with the person.",
-    "headshot": "",
+    "headshot": "/presenters/stephen-christopher-johnson/headshot.webp",
     "proudestAccomplishment": "I’m most proud of turning a problem I experienced during reentry into a working app. When I was pursuing software training, I saw how hard it could be to keep working toward a personal goal while meeting supervision requirements. I built Virtual Caseworker so someone like Jason can compare the app’s summary with his original orientation notice, then take a step toward becoming a barber. The AI helps him organize the information, but it doesn’t decide what counts for supervision or what goal he should pursue. I’m proud that I built something that makes room for both what a person has to do and what they want to do with their life.",
     "lessonLearned": "This project took me into a deep dive into governance automation.",
     "project": {

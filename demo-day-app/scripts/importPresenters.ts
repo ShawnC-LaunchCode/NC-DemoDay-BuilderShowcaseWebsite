@@ -8,6 +8,7 @@ import { google, drive_v3 } from 'googleapis';
 import { getAuthClient } from './auth';
 import { z } from 'zod';
 import sharp from 'sharp';
+import heicConvert from 'heic-convert';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 dotenv.config({ path: path.join(__dirname, '..', '.env.local') });
@@ -116,6 +117,12 @@ function isPublicImageUrl(url: string) {
   return typeof url === 'string' && /^(https?:\/\/).+\.(png|jpe?g|webp|avif|gif|svg)$/i.test(url.trim());
 }
 
+// HEIC/HEIF files carry an ISO-BMFF "ftyp" box whose brand names the format
+function isHeic(buf: Buffer): boolean {
+  if (buf.length < 12 || buf.toString('ascii', 4, 8) !== 'ftyp') return false;
+  return ['heic', 'heix', 'heim', 'heis', 'hevc', 'hevx', 'mif1', 'msf1'].includes(buf.toString('ascii', 8, 12));
+}
+
 async function downloadAndOptimizeImage(drive: drive_v3.Drive, fileId: string, destPath: string, accessToken: string) {
   try {
     const res = await fetch(`https://www.googleapis.com/drive/v3/files/${fileId}?alt=media`, {
@@ -131,10 +138,16 @@ async function downloadAndOptimizeImage(drive: drive_v3.Drive, fileId: string, d
     }
 
     const buffer = await res.arrayBuffer();
-    const nodeBuffer = Buffer.from(buffer);
-    
+    let nodeBuffer = Buffer.from(buffer);
+
+    // iPhone photos arrive as HEIC, which sharp's prebuilt binaries can't decode
+    if (isHeic(nodeBuffer)) {
+      nodeBuffer = Buffer.from(await heicConvert({ buffer: nodeBuffer, format: 'JPEG', quality: 0.92 }));
+    }
+
     // Optimize with sharp
     await sharp(nodeBuffer)
+      .rotate()
       .resize({ width: 800, withoutEnlargement: true })
       .webp({ quality: 80 })
       .toFile(destPath);
@@ -274,6 +287,21 @@ async function main() {
         const success = await downloadAndOptimizeImage(drive, driveId, dest, token.token);
         if (success) {
           mobilePath = `/presenters/${slug}/mobile.webp`;
+        }
+      }
+    }
+
+    // Some builders upload their headshot into the screenshot slots too; show placeholders instead
+    if (headshotPath) {
+      const headshotBytes = await fs.readFile(path.join(presenterDir, 'headshot.webp'));
+      for (const shot of ['desktop', 'mobile'] as const) {
+        const shotPath = shot === 'desktop' ? desktopPath : mobilePath;
+        if (shotPath !== `/presenters/${slug}/${shot}.webp`) continue;
+        const shotFile = path.join(presenterDir, `${shot}.webp`);
+        if (headshotBytes.equals(await fs.readFile(shotFile))) {
+          console.warn(`  ${shot} screenshot is the same image as the headshot; skipping it`);
+          await fs.rm(shotFile);
+          if (shot === 'desktop') desktopPath = ''; else mobilePath = '';
         }
       }
     }
