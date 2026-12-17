@@ -9,7 +9,7 @@ type Embed = { kind: "iframe"; src: string } | { kind: "file"; src: string };
 
 /**
  * Turn a submitted video link into something we can embed.
- * Supports YouTube (incl. unlisted), Vimeo, Loom, Google Drive, and direct video files.
+ * Supports YouTube (incl. unlisted), Vimeo, Loom, Descript, HeyGen, Google Drive, and direct video files.
  */
 function toEmbed(url: string): Embed | null {
   let u: URL;
@@ -41,6 +41,11 @@ function toEmbed(url: string): Embed | null {
   if (host === "share.descript.com") {
     const id = u.pathname.match(/^\/(?:view|embed)\/([a-zA-Z0-9]+)/)?.[1];
     return id ? { kind: "iframe", src: `https://share.descript.com/embed/${id}` } : null;
+  }
+  if (host === "app.heygen.com") {
+    // Share links look like /videos/<title-slug>-<32 hex id> or /share/<id>
+    const id = u.pathname.match(/^\/(?:videos|share|embeds?)\/(?:.*-)?([a-f0-9]{32})\/?$/i)?.[1];
+    return id ? { kind: "iframe", src: `https://app.heygen.com/embeds/${id}` } : null;
   }
   if (host === "drive.google.com") {
     const id = u.pathname.match(/\/file\/d\/([^/]+)/)?.[1] ?? u.searchParams.get("id");

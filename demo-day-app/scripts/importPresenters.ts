@@ -81,11 +81,16 @@ function parseCredentials(value: string) {
     if (username && password) return { username, password };
   }
   // Unlabeled: split on line breaks or a spaced separator first so hyphens inside values survive.
-  // Drop any line that is just a link to the app.
-  const spaced = value.split(/\s+[-/|]\s+|\n/).map((s) => s.trim()).filter((s) => s && !/^https?:\/\//i.test(s));
+  // Drop any line that is just a link to the app. Failing those, a tab or a run of spaces
+  // ("nextChapter    classOF2026!") separates the two.
+  const spaced = value.trim().split(/\s+[-/|]\s+|\n|\t|\s{2,}/).map((s) => s.trim()).filter((s) => s && !/^https?:\/\//i.test(s));
   const parts = spaced.length >= 2 ? spaced : value.split('-');
   if (parts.length < 2) return undefined;
-  return { username: parts[0].trim(), password: parts.slice(1).join('-').trim() };
+  // Labels typed without a colon: "username nextChapter - password classOF2026!"
+  return {
+    username: parts[0].replace(/^(user(?:name)?|e-?mail|login)\s*[:=]?\s+/i, '').trim(),
+    password: parts.slice(1).join('-').trim().replace(/^pass(?:word)?\s*[:=]?\s+/i, '').trim(),
+  };
 }
 
 // Learners often paste links without the scheme ("www.linkedin.com/in/...", "name.dev"),
@@ -366,7 +371,8 @@ async function main() {
         tagline: row[7] || '',
         category: row[8] || '',
         targetAudience: row[9] || '',
-        problem: row[10] || '',
+        // Drop the question itself when a learner pasted it in as the first line
+        problem: (row[10] || '').replace(/^what problem does (?:it|your project) solve\??\s*\n/i, '').trim(),
         keyFeatures,
         biggestChallenge: row[14] || '',
         futurePlans: row[15] || '',

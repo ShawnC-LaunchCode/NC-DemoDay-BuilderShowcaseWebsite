@@ -308,6 +308,10 @@
       "liveUrl": "https://projects.nullcorp.dev/ava-first-72/",
       "repositoryUrl": "https://github.com/mrmcgrain/ava-first-72",
       "requiresLogin": true,
+      "demoCredentials": {
+        "username": "nextChapter",
+        "password": "classOF2026!"
+      },
       "screenshots": {
         "desktop": "/presenters/michael-mcgrain/desktop.webp",
         "mobile": "/presenters/michael-mcgrain/mobile.webp"
@@ -441,7 +445,7 @@
         "desktop": "/presenters/amber-goding/desktop.webp",
         "mobile": "/presenters/amber-goding/mobile.webp"
       },
-      "videoUrl": "https://ambergoding.com/"
+      "videoUrl": "https://app.heygen.com/videos/steadroute-a-clearer-path-home-4418a1404daf4d6583dcbfb1b18e05c2"
     },
     "links": {
       "github": "https://github.com/amber-goding",
@@ -470,11 +474,11 @@
       "problem": "Formerly incarcerated job seekers with technical training or college degrees are caught between standard entry-level reentry jobs (where they are deemed overqualified) and skill-aligned professional roles (where conventional hiring filters and credential gaps block entry). This lack of visible, competency-based pathways forces skilled talent into severe underemployment and stalls economic reintegration.",
       "keyFeatures": [
         "Split-Screen RLHF Calibration Labs: Mirrors production annotation tools by pairing side-by-side model comparisons with untimed practice and instant, rubric-backed feedback on every rating.",
-        "Timed Qualification Exams & Hybrid Grading: Simulates real platform assessments under realistic time limits, combining deterministic rubric checks with AI-assisted grading to verify readiness",
+        "Timed Qualification Exams & Hybrid Grading: Simulates real platform assessments under realistic time limits, combining deterministic rubric checks with AI-assisted grading to verify readiness.",
         "Curated Opportunity & Referral Pipeline connects exam-verified candidates directly to vetted remote AI evaluation roles and referral pathways for hiring."
       ],
       "biggestChallenge": "The biggest product challenge is evolving our referral system from simple outbound links into formal B2B partnerships with AI data platforms. Graduates still take each platform's own qualification exam, so the hurdle is negotiating agreements that flag RaterReady completers for guaranteed human review rather than automated filtering, while unlocking institutional referral payouts to sustainably fund operations and keep the platform free.",
-      "futurePlans": "With another month, I would expand our Technical Skill preview into a full Technical Skill 1–6 curriculum that mirrors our generalist track with interactive lessons, calibration labs, and timed exams. To support hands-on verification, I would also build an isolated code sandbox where learners can test AI-generated Python and SQL outputs against hidden unit tests.",
+      "futurePlans": "With another month, I would expand our current tech skills preview into a full six-module curriculum, complete with an isolated Python and SQL sandbox for hidden unit-test checks. On the learner side, I would add split-screen Markdown rendering, varied sentence-length targets with deterministic gating, and an exam-locked curriculum coach for quick troubleshooting.",
       "techStack": [
         "React",
         "TypeScript",
@@ -672,7 +676,7 @@
       "tagline": "Virtual Caseworker helps people returning home turn probation or parole paperwork into a clear plan without putting their own goals on hold.",
       "category": "Productivity",
       "targetAudience": "The primary users are adults returning home on probation or parole who are balancing check-ins and required programs with goals like finding work, going back to school, or learning a trade. Participants can choose what progress to bring to a caseworker or supervision officer, giving the people supporting them a clearer picture of where help is needed.",
-      "problem": "What problem does it solve?\nPeople returning home often have to piece together what’s required from paperwork, emails, and conversations. A calendar can tell someone when to show up, but not what to bring, what to do next, or how to keep a personal goal moving. When progress is scattered, people may also have to explain it from scratch to each organization helping them. Virtual Caseworker gives them one place to organize those next steps and keep a record they control.",
+      "problem": "People returning home often have to piece together what’s required from paperwork, emails, and conversations. A calendar can tell someone when to show up, but not what to bring, what to do next, or how to keep a personal goal moving. When progress is scattered, people may also have to explain it from scratch to each organization helping them. Virtual Caseworker gives them one place to organize those next steps and keep a record they control.",
       "keyFeatures": [
         "Participants upload a notice and compare the details the app pulls out with the original before adding them to their plan.",
         "Participants choose a goal, like becoming a barber, and plan their next steps alongside required check-ins and appointments.",
