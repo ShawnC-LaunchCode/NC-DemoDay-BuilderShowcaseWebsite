@@ -308,15 +308,11 @@
       "liveUrl": "https://projects.nullcorp.dev/ava-first-72/",
       "repositoryUrl": "https://github.com/mrmcgrain/ava-first-72",
       "requiresLogin": true,
-      "demoCredentials": {
-        "username": "username nextChapter",
-        "password": "classOF2026!"
-      },
       "screenshots": {
         "desktop": "/presenters/michael-mcgrain/desktop.webp",
         "mobile": "/presenters/michael-mcgrain/mobile.webp"
       },
-      "videoUrl": "https://TBA.com"
+      "videoUrl": "https://drive.google.com/file/d/1Dz0iK_y2Il5ctaKy8o6MSfyfho351aVj/view?usp=sharing"
     },
     "links": {
       "github": "https://github.com/mrmcgrain",
@@ -667,32 +663,48 @@
     "id": "stephen-christopher-johnson",
     "slug": "stephen-christopher-johnson",
     "name": "Stephen Christopher Johnson",
-    "bio": "I’m Stephen Johnson, a former tutor and a software developer training with Next Chapter. I built Virtual Caseworker, a prototype that helps people returning home from incarceration keep track of supervision requirements without putting their own goals on hold. I enjoy turning complicated processes into tools people can use, especially when the challenge is figuring out where AI can help and which decisions should stay with the person.",
+    "bio": "I’m Stephen Johnson, a former tutor and a software developer in the Next Chapter fellowship. I built Virtual Caseworker after seeing firsthand how hard it can be to pursue a personal goal while meeting supervision requirements. I enjoy turning complicated processes into tools people can use and figuring out where AI can help without taking decisions away from them.",
     "headshot": "/presenters/stephen-christopher-johnson/headshot.webp",
-    "proudestAccomplishment": "I’m most proud of turning a problem I experienced during reentry into a working app. When I was pursuing software training, I saw how hard it could be to keep working toward a personal goal while meeting supervision requirements. I built Virtual Caseworker so someone like Jason can compare the app’s summary with his original orientation notice, then take a step toward becoming a barber. The AI helps him organize the information, but it doesn’t decide what counts for supervision or what goal he should pursue. I’m proud that I built something that makes room for both what a person has to do and what they want to do with their life.",
-    "lessonLearned": "This project took me into a deep dive into governance automation.",
+    "proudestAccomplishment": "I’m most proud of the governance work I built around Virtual Caseworker. A mistake in an app that handles supervision information can have real consequences, so passing code tests wasn’t enough. I built a release report that keeps the release marked as blocked when required review evidence is missing. The report doesn’t stop deployment by itself yet, but it makes clear what still needs human review.",
+    "lessonLearned": "I learned that getting AI to produce an answer is different from proving that answer is ready to use. In the app, participants can check extracted details against the original notice. In development, I learned to separate passing tests from evidence that a release is ready for review. My next step is to automate more of those checks so I can reuse them across projects.",
     "project": {
       "name": "Virtual Caseworker",
-      "tagline": "Virtual Caseworker helps people returning home from incarceration turn probation or parole paperwork into a clear plan without putting their own goals on hold.",
+      "tagline": "Virtual Caseworker helps people returning home turn probation or parole paperwork into a clear plan without putting their own goals on hold.",
       "category": "Productivity",
-      "targetAudience": "Virtual Caseworker is designed for adults returning home from incarceration on probation or parole, especially people juggling check-ins and required programs while trying to find work, go back to school, or learn a trade. It can also help reentry caseworkers support those goals when participants choose to share their plans and progress.",
-      "problem": "When people come home on probation or parole, they may have to piece together what’s required from paperwork, emails, and conversations. Keeping up with check-ins and required programs can mean putting goals like going back to school or learning a trade on hold. A calendar can remind someone when orientation is, but a reminder alone doesn’t give them a plan for meeting their requirements and making progress on their own goals.",
+      "targetAudience": "The primary users are adults returning home on probation or parole who are balancing check-ins and required programs with goals like finding work, going back to school, or learning a trade. Participants can choose what progress to bring to a caseworker or supervision officer, giving the people supporting them a clearer picture of where help is needed.",
+      "problem": "What problem does it solve?\nPeople returning home often have to piece together what’s required from paperwork, emails, and conversations. A calendar can tell someone when to show up, but not what to bring, what to do next, or how to keep a personal goal moving. When progress is scattered, people may also have to explain it from scratch to each organization helping them. Virtual Caseworker gives them one place to organize those next steps and keep a record they control.",
       "keyFeatures": [
-        "Supervision notice review: Participants can upload a notice, see the requirements the app pulls out, and check them against the original before adding them to their plan.",
-        "Personal goal planning: Participants choose a goal, like becoming a barber, and break it into manageable steps alongside required check-ins and appointments.",
-        "Practical skill-building: Participants can practice skills that move them toward their goals, like writing an email to ask a barber school about evening classes."
+        "Participants upload a notice and compare the details the app pulls out with the original before adding them to their plan.",
+        "Participants choose a goal, like becoming a barber, and plan their next steps alongside required check-ins and appointments.",
+        "Practical skill-building Participants practice skills that move them toward a goal, like drafting an email to ask a barber school about evening classes."
       ],
-      "biggestChallenge": "The hardest part was making AI useful without making it the authority on someone’s probation or parole. A misread date could mean missing a required appointment. I built a review step so participants can compare what the app extracts with the original notice and confirm what matches before using it in their plan. The app helps organize the information; it doesn’t decide what counts for supervision.",
-      "futurePlans": "I’d turn my barber-school prototype into a reusable career planning tool. Someone could start with “I want to be a barber,” compare training options by cost and schedule, and build a 30-, 60-, and 90-day plan around the commitments they already have. I’d test it with a reentry organization using fictional scenarios to see whether people leave knowing what to do next, like calling a school to confirm evening hours and total cost.",
+      "biggestChallenge": "The hardest part was making AI useful without letting it decide what someone is required to do. A misread date could mean missing an appointment. I built a review step so participants can check extracted details against the original notice before using them in their plan. The app organizes information; it doesn’t determine compliance.",
+      "futurePlans": "I’d turn the barber-school prototype into a reusable tool for exploring career paths. Someone could start with a broad interest, compare training costs and schedules, and turn what they learn into a 30-, 60-, and 90-day plan. I’d test it with fictional scenarios and a reentry organization to see whether people can identify one next step they can actually take.",
       "techStack": [
         "React",
         "TypeScript",
         "JavaScript",
         "Next.js",
+        "Node.js",
         "PostgreSQL",
-        "OpenAI API",
         "Neon",
-        "Vercel"
+        "Vercel",
+        "HTML/CSS",
+        "Prisma",
+        "Clerk",
+        "Vercel Private Blob",
+        "Vercel AI SDK",
+        "Vercel AI Gateway",
+        "pdf-parse",
+        "Mammoth",
+        "Tesseract.js",
+        "Playwright",
+        "Vitest",
+        "ESLint",
+        "Git/GitHub",
+        "GitHub Actions",
+        "PowerShell",
+        "OpenAI Codex"
       ],
       "aiUsage": [
         "Planning",
@@ -709,19 +721,19 @@
       "repositoryUrl": "https://github.com/stevieceejay/Virtual-Caseworker.git",
       "requiresLogin": true,
       "demoCredentials": {
-        "username": "stevieceejayts@gmail.com",
-        "password": "testbaby1212"
+        "username": "jasonbeggins8@gmail.com",
+        "password": "lilbiggietest1212"
       },
       "screenshots": {
-        "desktop": "",
-        "mobile": ""
+        "desktop": "/presenters/stephen-christopher-johnson/desktop.webp",
+        "mobile": "/presenters/stephen-christopher-johnson/mobile.webp"
       },
-      "videoUrl": "https://youtu.be/nbCTINENAJk"
+      "videoUrl": "https://youtu.be/nbCTINENAJk?si=yK8e8zc9WAYfvV_i"
     },
     "links": {
       "github": "https://github.com/stevieceejay",
-      "linkedin": "https://www.linkedin.com/in/stephen-cj-johnson",
-      "portfolio": "https://virtual-caseworker-kkxi8dj23-stevieceejay.vercel.app/"
+      "linkedin": "http://www.linkedin.com/in/stephen-cj-johnson",
+      "portfolio": "https://stephen-johnson-virtual-caseworker.next-chapter-6953.chatgpt.site"
     },
     "publishing": {
       "approved": true,

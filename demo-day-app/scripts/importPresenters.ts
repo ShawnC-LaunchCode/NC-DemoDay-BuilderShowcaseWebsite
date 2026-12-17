@@ -123,7 +123,7 @@ function isHeic(buf: Buffer): boolean {
   return ['heic', 'heix', 'heim', 'heis', 'hevc', 'hevx', 'mif1', 'msf1'].includes(buf.toString('ascii', 8, 12));
 }
 
-async function downloadAndOptimizeImage(drive: drive_v3.Drive, fileId: string, destPath: string, accessToken: string) {
+async function downloadAndOptimizeImage(drive: drive_v3.Drive, fileId: string, destPath: string, accessToken: string, isHeadshot = false) {
   try {
     const res = await fetch(`https://www.googleapis.com/drive/v3/files/${fileId}?alt=media`, {
       headers: {
@@ -143,6 +143,20 @@ async function downloadAndOptimizeImage(drive: drive_v3.Drive, fileId: string, d
     // iPhone photos arrive as HEIC, which sharp's prebuilt binaries can't decode
     if (isHeic(nodeBuffer)) {
       nodeBuffer = Buffer.from(await heicConvert({ buffer: nodeBuffer, format: 'JPEG', quality: 0.92 }));
+    }
+
+    // Headshots show in a circle cropped to the photo's center. A very tall photo (often a
+    // still from a vertical video) would lose the top of the head, so trim any letterbox
+    // bars and keep the top 4:5 of it, where the face is.
+    if (isHeadshot) {
+      const upright = await sharp(nodeBuffer).rotate().toBuffer({ resolveWithObject: true });
+      if (upright.info.height > upright.info.width * 1.6) {
+        const trimmed = await sharp(upright.data).trim({ threshold: 20 }).toBuffer({ resolveWithObject: true });
+        const { width, height } = trimmed.info;
+        nodeBuffer = await sharp(trimmed.data)
+          .extract({ left: 0, top: 0, width, height: Math.min(height, Math.round(width * 1.25)) })
+          .toBuffer();
+      }
     }
 
     // Optimize with sharp
@@ -212,8 +226,29 @@ async function main() {
   const publicDir = path.join(process.cwd(), 'public', 'presenters');
   await fs.mkdir(publicDir, { recursive: true });
 
-  // Skip header row (index 0)
+  // A builder who resubmits the form instead of editing gets a second row. Keep their newest
+  // submission (by form timestamp), placed where their first row sits in the sheet's order.
+  const submittedAt = (r: unknown[], index: number) => {
+    const t = Date.parse(String(r[0] ?? ''));
+    return Number.isNaN(t) ? index : t;
+  };
+  const chosenRow = new Map<string, number>();
+  const slugOrder: string[] = [];
   for (let i = 1; i < rows.length; i++) {
+    const name = String(rows[i][2] ?? '').trim();
+    if (!name) continue;
+    const slug = generateSlug(name);
+    const current = chosenRow.get(slug);
+    if (current === undefined) {
+      slugOrder.push(slug);
+      chosenRow.set(slug, i);
+    } else {
+      console.warn(`Duplicate submission for ${name} (sheet rows ${current + 1} and ${i + 1}); using the newest`);
+      if (submittedAt(rows[i], i) >= submittedAt(rows[current], current)) chosenRow.set(slug, i);
+    }
+  }
+
+  for (const i of slugOrder.map((s) => chosenRow.get(s)!)) {
     // Trim stray whitespace from every answer (e.g. a pasted URL with a leading space)
     const row: string[] = rows[i].map((cell) => (typeof cell === 'string' ? cell.trim() : String(cell ?? '')));
 
@@ -236,7 +271,7 @@ async function main() {
       const driveId = extractDriveId(headshotUrl);
       if (driveId && token.token) {
         const dest = path.join(presenterDir, 'headshot.webp');
-        const success = await downloadAndOptimizeImage(drive, driveId, dest, token.token);
+        const success = await downloadAndOptimizeImage(drive, driveId, dest, token.token, true);
         if (success) {
           headshotPath = `/presenters/${slug}/headshot.webp`;
         }
